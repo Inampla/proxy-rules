@@ -1,0 +1,26 @@
+# NAME: American Express
+# DESCRIPTION: Supplemental rules for American Express and related services
+
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,aexp.com
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,aexpfeedback.com
+DOMAIN-SUFFIX,americanexpresscruise.com
+DOMAIN-SUFFIX,amexnetwork.com
+DOMAIN-SUFFIX,resy.com
+DOMAIN-SUFFIX,exploretock.com
+DOMAIN-SUFFIX,tockhq.com
+# DOMAIN-SUFFIX,amex.ca
+# DOMAIN-SUFFIX,americanexpress.com.bh
+# DOMAIN-SUFFIX,americanexpress.com.cn
+# DOMAIN-SUFFIX,americanexpress.co.il
+# DOMAIN-SUFFIX,americanexpress.com.jo
+# DOMAIN-SUFFIX,americanexpress.com.kw
+# DOMAIN-SUFFIX,americanexpress.com.lb
+# DOMAIN-SUFFIX,americanexpress.com.om
+# DOMAIN-SUFFIX,americanexpress.com.qa
+# DOMAIN-SUFFIX,americanexpress.com.sa
+# DOMAIN-SUFFIX,americanexpress.lk
+# DOMAIN-SUFFIX,americanexpress.ch
+# DOMAIN-SUFFIX,americanexpress.com.tr
+# DOMAIN-SUFFIX,americanexpress.ae

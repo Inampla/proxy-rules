@@ -1,0 +1,5 @@
+# NAME: Cathay Bank
+# DESCRIPTION: Supplemental rules for Cathay Bank and related services
+
+DOMAIN-SUFFIX,cathaybank.com
+DOMAIN-SUFFIX,cathaygeneralbancorp.com

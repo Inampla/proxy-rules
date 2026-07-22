@@ -1,0 +1,24 @@
+# NAME: Charles Schwab
+# DESCRIPTION: Supplemental rules for Charles Schwab and related services
+
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwabjobs.com
+DOMAIN-SUFFIX,schwabmoneywise.com
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabnetwork.com
+DOMAIN-SUFFIX,schwabworkplaceservices.com
+DOMAIN-SUFFIX,schwabcharitable.org
+DOMAIN-SUFFIX,schwabfoundation.org
+DOMAIN-SUFFIX,schwabbank.com
+DOMAIN-SUFFIX,schwabbankfunds.com
+DOMAIN-SUFFIX,schwaballiance.com
+DOMAIN-SUFFIX,schwabadvisorcenter.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
+DOMAIN-SUFFIX,tos.mx
+# DOMAIN-SUFFIX,schwab.co.uk
+# DOMAIN-SUFFIX,schwab.com.hk
+# DOMAIN-SUFFIX,schwab.com.sg

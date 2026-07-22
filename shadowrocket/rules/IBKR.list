@@ -1,0 +1,16 @@
+# NAME: Interactive Brokers
+# DESCRIPTION: Supplemental rules for Interactive Brokers and related services
+
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkrguides.com
+DOMAIN-SUFFIX,interactiveadvisors.com
+DOMAIN-SUFFIX,forecastex.com
+# DOMAIN-SUFFIX,interactivebrokers.ca
+# DOMAIN-SUFFIX,interactivebrokers.co.uk
+# DOMAIN-SUFFIX,interactivebrokers.ie
+# DOMAIN-SUFFIX,interactivebrokers.com.au
+# DOMAIN-SUFFIX,interactivebrokers.com.hk
+# DOMAIN-SUFFIX,interactivebrokers.co.in
+# DOMAIN-SUFFIX,interactivebrokers.co.jp
+# DOMAIN-SUFFIX,interactivebrokers.com.sg

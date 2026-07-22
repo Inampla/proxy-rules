@@ -1,0 +1,6 @@
+# NAME: Revolut
+# DESCRIPTION: Supplemental rules for Revolut and related services
+
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,revolut.me
+DOMAIN-SUFFIX,revolut.codes
