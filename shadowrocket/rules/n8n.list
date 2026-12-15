@@ -1,0 +1,5 @@
+# NAME: n8n
+
+DOMAIN,n8niostorageaccount.blob.core.windows.net
+DOMAIN-SUFFIX,n8n.cloud
+DOMAIN-SUFFIX,n8n.io

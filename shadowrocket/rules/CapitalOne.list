@@ -1,5 +1,4 @@
 # NAME: Capital One
-# DESCRIPTION: Supplemental rules for Capital One and related services
 
 DOMAIN-SUFFIX,capitalone.com
 DOMAIN-SUFFIX,capitalonegslbex.com
@@ -21,3 +20,5 @@ DOMAIN-SUFFIX,capitalonesoftware.com
 DOMAIN-SUFFIX,capitaloneads.com
 DOMAIN-SUFFIX,capitaloneventures.com
 DOMAIN-SUFFIX,capitalone.science
+
+DOMAIN,capitalonetravel.smart.link

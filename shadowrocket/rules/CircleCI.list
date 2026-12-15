@@ -1,0 +1,5 @@
+# NAME: CircleCI
+
+DOMAIN,circleci-binary-releases.s3.amazonaws.com
+DOMAIN-SUFFIX,circle-artifacts.com
+DOMAIN-SUFFIX,circleci.com

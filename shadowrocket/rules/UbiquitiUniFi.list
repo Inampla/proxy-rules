@@ -1,0 +1,7 @@
+# NAME: UbiquitiUniFi
+
+DOMAIN,dl.ubnt.com
+DOMAIN,fw-download.ubnt.com
+DOMAIN,fw-update.ubnt.com
+DOMAIN-SUFFIX,ui.com
+DOMAIN-SUFFIX,ui.com.cn

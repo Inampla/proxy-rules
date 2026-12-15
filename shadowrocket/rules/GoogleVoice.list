@@ -1,0 +1,10 @@
+# NAME: GoogleVoice
+
+DOMAIN,voice-pa.googleapis.com
+DOMAIN,voice.googleapis.com
+DOMAIN-SUFFIX,googlevoice.com
+DOMAIN-SUFFIX,telephony.goog
+DOMAIN-SUFFIX,voice.google.com
+
+IP-CIDR,74.125.39.0/24,no-resolve
+IP-CIDR,2001:4860:4864:2::/64,no-resolve

@@ -1,0 +1,18 @@
+# NAME: FindMy
+
+DOMAIN,findmy.apple.com
+DOMAIN,fmf.icloud.com
+DOMAIN,fmf.icloud.com.cn
+DOMAIN,fmfmobile.icloud.com
+DOMAIN,fmfmobile.icloud.com.cn
+DOMAIN,fmip.icloud.com
+DOMAIN,fmip.icloud.com.cn
+DOMAIN,fmipmobile.icloud.com
+DOMAIN,fmipmobile.icloud.com.cn
+DOMAIN,statici.icloud.com
+DOMAIN-WILDCARD,p*-fmf.icloud.com
+DOMAIN-WILDCARD,p*-fmfmobile.icloud.com
+DOMAIN-WILDCARD,p*-fmfmobile.icloud.com.cn
+DOMAIN-WILDCARD,p*-fmip.icloud.com
+DOMAIN-WILDCARD,p*-fmipmobile.icloud.com
+DOMAIN-WILDCARD,p*-fmipmobile.icloud.com.cn

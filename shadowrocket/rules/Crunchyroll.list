@@ -1,0 +1,6 @@
+# NAME: Crunchyroll
+
+DOMAIN,sa.etp-prod.com
+DOMAIN,static.etp-prod.com
+DOMAIN-SUFFIX,crunchyroll.com
+DOMAIN-SUFFIX,crunchyrollsvc.com

@@ -1,0 +1,13 @@
+# NAME: NowTVHK
+
+DOMAIN,account.now.com
+DOMAIN,id.now.com
+DOMAIN,idbe.now.com
+DOMAIN,now-player-x.firebaseapp.com
+DOMAIN,now-player-x.firebaseio.com
+DOMAIN,nowtv-strapi-bucket.s3.ap-southeast-1.amazonaws.com
+DOMAIN,tvbinding.now.com
+DOMAIN-SUFFIX,now-tv.com
+DOMAIN-SUFFIX,nowplayer.now.com
+DOMAIN-SUFFIX,nowtv.hk
+DOMAIN-SUFFIX,nowtv.now.com

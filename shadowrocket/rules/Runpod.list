@@ -1,0 +1,5 @@
+# NAME: Runpod
+
+DOMAIN,api.runpod.ai
+DOMAIN-SUFFIX,proxy.runpod.net
+DOMAIN-SUFFIX,runpod.io

@@ -1,5 +1,4 @@
 # NAME: Bank of America
-# DESCRIPTION: Supplemental rules for Bank of America and related services
 
 DOMAIN-SUFFIX,bankofamerica.com
 DOMAIN-SUFFIX,bofa.com
@@ -12,3 +11,5 @@ DOMAIN-SUFFIX,baml.com
 DOMAIN-SUFFIX,bofasecurities.com
 DOMAIN-SUFFIX,ustrust.com
 DOMAIN-SUFFIX,works.com
+
+DOMAIN-SUFFIX,bac-assets.com

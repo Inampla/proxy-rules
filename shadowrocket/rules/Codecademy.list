@@ -1,0 +1,9 @@
+# NAME: Codecademy
+
+DOMAIN,codecademy-prod.s3.amazonaws.com
+DOMAIN,propeller.codecademy.dev
+DOMAIN-SUFFIX,cc-le-cf.com
+DOMAIN-SUFFIX,cc-propeller.cloud
+DOMAIN-SUFFIX,cc-propeller.com
+DOMAIN-SUFFIX,codecademy.cloud
+DOMAIN-SUFFIX,codecademy.com

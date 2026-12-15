@@ -1,0 +1,9 @@
+# NAME: Figma
+
+DOMAIN,figma-alpha-api.s3-us-west-2.amazonaws.com
+DOMAIN,figma-alpha-api.s3.us-west-2.amazonaws.com
+DOMAIN,figma-alpha.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,figma-gov.com
+DOMAIN-SUFFIX,figma.com
+DOMAIN-SUFFIX,figma.net
+DOMAIN-SUFFIX,figma.site

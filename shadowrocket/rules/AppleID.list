@@ -1,0 +1,13 @@
+# NAME: AppleID
+
+DOMAIN,appleid.apple.com.akadns.net
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,identity.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,idmsa.apple.com.akadns.net
+DOMAIN,idv-prod1.apple.com
+DOMAIN,idv.cdn-apple.com
+DOMAIN,iforgot.apple.com
+DOMAIN-SUFFIX,account.apple.com
+DOMAIN-SUFFIX,appleid.apple.com

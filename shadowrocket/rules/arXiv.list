@@ -1,0 +1,4 @@
+# NAME: arXiv
+
+DOMAIN,arxiv.s3.amazonaws.com
+DOMAIN-SUFFIX,arxiv.org

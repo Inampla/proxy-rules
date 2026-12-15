@@ -1,5 +1,4 @@
 # NAME: BMO
-# DESCRIPTION: Supplemental rules for BMO and related services
 
 DOMAIN-SUFFIX,bmo.com
 DOMAIN-SUFFIX,bmoalto.com
@@ -9,3 +8,8 @@ DOMAIN-SUFFIX,bmocm.com
 DOMAIN-SUFFIX,bmogam.com
 DOMAIN-SUFFIX,bmoharris.com
 DOMAIN-SUFFIX,bankofthewest.com
+
+DOMAIN,bmo.bynder.com
+DOMAIN,bmoharris.ecx.seic.com
+DOMAIN-SUFFIX,bmofamilyoffice.com
+DOMAIN-SUFFIX,dinersclubus.com

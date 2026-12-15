@@ -1,5 +1,6 @@
 # NAME: BBAE
-# DESCRIPTION: Supplemental rules for BBAE and related services
 
 DOMAIN-SUFFIX,bbae.com
 DOMAIN-SUFFIX,rbsecurities.com
+
+DOMAIN,bbae.sng.link

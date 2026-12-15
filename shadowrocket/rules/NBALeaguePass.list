@@ -1,0 +1,14 @@
+# NAME: NBALeaguePass
+
+DOMAIN,api.nba.net
+DOMAIN,cdn.nba.com
+DOMAIN,content-api-prod.nba.com
+DOMAIN,id.nba.com
+DOMAIN,nba.com
+DOMAIN,nbadsdmt.akamaized.net
+DOMAIN,nbavod-f.akamaihd.net
+DOMAIN,neulionscnbav2-a.akamaihd.net
+DOMAIN,secure.nba.com
+DOMAIN,stats.nba.com
+DOMAIN,www.nba.com
+DOMAIN-SUFFIX,watch.nba.com

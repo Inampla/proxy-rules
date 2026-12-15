@@ -1,0 +1,7 @@
+# NAME: Bluesky
+
+DOMAIN,api.bsky.chat
+DOMAIN,blueskyweb.zendesk.com
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.social

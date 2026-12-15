@@ -1,0 +1,8 @@
+# NAME: QuickConnect
+
+DOMAIN,account.synology.com
+DOMAIN,sns.synology.com
+DOMAIN-SUFFIX,quickconnect.cn
+DOMAIN-SUFFIX,quickconnect.com
+DOMAIN-SUFFIX,quickconnect.synology.com
+DOMAIN-SUFFIX,quickconnect.to

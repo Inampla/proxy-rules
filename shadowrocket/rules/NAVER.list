@@ -1,0 +1,26 @@
+# NAME: NAVER
+
+DOMAIN,blogfiles.naver.net
+DOMAIN,blogpfthumb.phinf.naver.net
+DOMAIN,cafeptthumb-phinf.pstatic.net
+DOMAIN,m.naver.com
+DOMAIN,mm.naver.net
+DOMAIN,mm.pstatic.net
+DOMAIN,mml.naver.net
+DOMAIN,mml.pstatic.net
+DOMAIN,naver.com
+DOMAIN,pm.naver.net
+DOMAIN,pm.pstatic.net
+DOMAIN,s.naver.net
+DOMAIN,s.pstatic.net
+DOMAIN,ssl.pstatic.net
+DOMAIN,sstatic.naver.net
+DOMAIN,www.naver.com
+DOMAIN-SUFFIX,blog.naver.com
+DOMAIN-SUFFIX,cafe.naver.com
+DOMAIN-SUFFIX,kin.naver.com
+DOMAIN-SUFFIX,mail.naver.com
+DOMAIN-SUFFIX,naver.me
+DOMAIN-SUFFIX,news.naver.com
+DOMAIN-SUFFIX,nid.naver.com
+DOMAIN-SUFFIX,search.naver.com

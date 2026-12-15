@@ -1,0 +1,7 @@
+# NAME: ViuTV
+
+DOMAIN,api.viu.now.com
+DOMAIN,fwp.nowe.com
+DOMAIN,viutv-cms.s3.amazonaws.com
+DOMAIN-SUFFIX,viu.tv
+DOMAIN-WILDCARD,ewcdn*.nowe.com

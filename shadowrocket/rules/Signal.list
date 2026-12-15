@@ -1,0 +1,13 @@
+# NAME: Signal
+
+DOMAIN,reflector-signal.global.ssl.fastly.net
+DOMAIN-SUFFIX,signal.art
+DOMAIN-SUFFIX,signal.group
+DOMAIN-SUFFIX,signal.link
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,signal.tube
+DOMAIN-SUFFIX,signalcaptchas.org
+DOMAIN-SUFFIX,signalfoundation.org
+DOMAIN-SUFFIX,signalusers.org
+DOMAIN-SUFFIX,whispersystems.org

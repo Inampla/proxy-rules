@@ -1,5 +1,4 @@
 # NAME: American Express
-# DESCRIPTION: Supplemental rules for American Express and related services
 
 DOMAIN-SUFFIX,americanexpress.com
 DOMAIN-SUFFIX,aexp.com
@@ -24,3 +23,5 @@ DOMAIN-SUFFIX,tockhq.com
 # DOMAIN-SUFFIX,americanexpress.ch
 # DOMAIN-SUFFIX,americanexpress.com.tr
 # DOMAIN-SUFFIX,americanexpress.ae
+
+DOMAIN,m.amex

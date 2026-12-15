@@ -1,5 +1,4 @@
 # NAME: Charles Schwab
-# DESCRIPTION: Supplemental rules for Charles Schwab and related services
 
 DOMAIN-SUFFIX,schwab.com
 DOMAIN-SUFFIX,aboutschwab.com
@@ -22,3 +21,7 @@ DOMAIN-SUFFIX,tos.mx
 # DOMAIN-SUFFIX,schwab.co.uk
 # DOMAIN-SUFFIX,schwab.com.hk
 # DOMAIN-SUFFIX,schwab.com.sg
+
+DOMAIN-SUFFIX,csimfunds.com
+DOMAIN-SUFFIX,schwab529plan.com
+DOMAIN-SUFFIX,schwabinstitutional.com

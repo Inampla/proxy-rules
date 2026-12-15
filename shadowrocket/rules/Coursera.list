@@ -1,0 +1,13 @@
+# NAME: Coursera
+
+DOMAIN,coursera-instructor-photos.s3.amazonaws.com
+DOMAIN,coursera-university-assets.s3.amazonaws.com
+DOMAIN,coursera.s3.amazonaws.com
+DOMAIN,d15cw65ipctsrr.cloudfront.net
+DOMAIN,d3njjcbhbojbot.cloudfront.net
+DOMAIN-SUFFIX,coursera-for-business.org
+DOMAIN-SUFFIX,coursera.com
+DOMAIN-SUFFIX,coursera.community
+DOMAIN-SUFFIX,coursera.help
+DOMAIN-SUFFIX,coursera.org
+DOMAIN-SUFFIX,coursera.support

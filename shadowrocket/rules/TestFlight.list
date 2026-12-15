@@ -1,0 +1,6 @@
+# NAME: TestFlight
+
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com.edgekey.net
+DOMAIN-SUFFIX,testflight.apple.com
+DOMAIN-SUFFIX,testflightapp.com

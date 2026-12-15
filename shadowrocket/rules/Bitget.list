@@ -1,5 +1,4 @@
 # NAME: Bitget
-# DESCRIPTION: Supplemental rules for Bitget and related services
 
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitgetapp.com
@@ -15,3 +14,5 @@ DOMAIN-SUFFIX,bgw.world
 DOMAIN-SUFFIX,bgwapi.io
 DOMAIN-SUFFIX,bitgetapi.com
 # DOMAIN,bitgetlimited.github.io
+
+DOMAIN-SUFFIX,bitgetwallet.io

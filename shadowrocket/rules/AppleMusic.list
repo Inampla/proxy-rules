@@ -1,0 +1,19 @@
+# NAME: AppleMusic
+
+DOMAIN,aod-ssl.itunes.apple.com
+DOMAIN,aod.itunes.apple.com
+DOMAIN,audio-ssl.itunes.apple.com
+DOMAIN,audio.itunes.apple.com
+DOMAIN,audiocontentdownload.apple.com
+DOMAIN,mvod.itunes.apple.com
+DOMAIN,radio-activity.itunes.apple.com
+DOMAIN,radio.itunes.apple.com
+DOMAIN,streamingaudio.itunes.apple.com
+DOMAIN-SUFFIX,applemusic.com
+DOMAIN-SUFFIX,applemusic.com.au
+DOMAIN-SUFFIX,applemusicconnect.com
+DOMAIN-SUFFIX,applemusicfestival.com
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,musickit.net
+DOMAIN-WILDCARD,aod-*.itunes.apple.com
+DOMAIN-WILDCARD,audio-*.itunes.apple.com

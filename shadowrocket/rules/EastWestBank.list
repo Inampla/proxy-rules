@@ -1,7 +1,9 @@
 # NAME: East West Bank
-# DESCRIPTION: Supplemental rules for East West Bank and related services
 
 DOMAIN-SUFFIX,eastwestbank.com
 DOMAIN-SUFFIX,velobank.com
 # DOMAIN-SUFFIX,eastwestbank.com.cn
 # DOMAIN-SUFFIX,eastwest.bankonline.com
+
+DOMAIN,depositbridgeplus-eastwestbank.fisglobal.com
+DOMAIN,eastwestbank.banzai.org

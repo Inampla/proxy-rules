@@ -1,0 +1,19 @@
+# NAME: Yahoo
+
+DOMAIN,public-cdn.news-nice-prod-gcp-global.gcp.yahoo.cloud
+DOMAIN-SUFFIX,yahoo.ca
+DOMAIN-SUFFIX,yahoo.co.uk
+DOMAIN-SUFFIX,yahoo.com
+DOMAIN-SUFFIX,yahoo.com.au
+DOMAIN-SUFFIX,yahoo.com.hk
+DOMAIN-SUFFIX,yahoo.com.sg
+DOMAIN-SUFFIX,yahoo.com.tw
+DOMAIN-SUFFIX,yahoo.de
+DOMAIN-SUFFIX,yahoo.es
+DOMAIN-SUFFIX,yahoo.fr
+DOMAIN-SUFFIX,yahoo.it
+DOMAIN-SUFFIX,yahoo.net
+DOMAIN-SUFFIX,yahooapis.com
+DOMAIN-SUFFIX,yimg.com
+DOMAIN-SUFFIX,ymail.com
+DOMAIN-SUFFIX,yusercontent.com

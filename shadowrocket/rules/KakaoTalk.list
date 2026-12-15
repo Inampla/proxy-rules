@@ -1,0 +1,18 @@
+# NAME: KakaoTalk
+
+DOMAIN,accounts.kakao.com
+DOMAIN,app-pc.kakaocdn.net
+DOMAIN,center-pf.kakao.com
+DOMAIN,friend-picker.kakao.com
+DOMAIN,iopen.kakaocdn.net
+DOMAIN,kapi.kakao.com
+DOMAIN,kauth.kakao.com
+DOMAIN,pf.kakao.com
+DOMAIN,sharer.kakao.com
+DOMAIN,talk-apps.kakao.com
+DOMAIN,talksafety.kakao.com
+DOMAIN,www.kakaocorp.com
+DOMAIN-SUFFIX,kakaotalk.com
+DOMAIN-SUFFIX,kakaotalk.jp
+DOMAIN-SUFFIX,open.kakao.com
+DOMAIN-SUFFIX,talk.kakao.com

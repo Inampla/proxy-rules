@@ -1,5 +1,4 @@
 # NAME: Bybit
-# DESCRIPTION: Supplemental rules for Bybit and related services
 
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybit.global
@@ -28,3 +27,5 @@ DOMAIN,bybit.ada.support
 # DOMAIN-SUFFIX,bybitgeorgia.ge
 # DOMAIN-SUFFIX,bybit.ae
 # DOMAIN-SUFFIX,bybit.id
+
+DOMAIN-SUFFIX,bybit.org

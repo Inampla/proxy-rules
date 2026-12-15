@@ -1,0 +1,22 @@
+# NAME: Plex
+
+DOMAIN,account.plex.tv
+DOMAIN,api.plex.tv
+DOMAIN,app.plex.tv
+DOMAIN,clients.plex.tv
+DOMAIN,community.plex.tv
+DOMAIN,features.plex.tv
+DOMAIN,images.plex.tv
+DOMAIN,luma.plex.tv
+DOMAIN,metadata-static.plex.tv
+DOMAIN,notifications.plex.tv
+DOMAIN,plex.tv
+DOMAIN,provider-static.plex.tv
+DOMAIN,pubsub.plex.tv
+DOMAIN,support.plex.tv
+DOMAIN,together.plex.tv
+DOMAIN,watch.plex.tv
+DOMAIN,www.plex.tv
+DOMAIN-SUFFIX,plex.services
+DOMAIN-SUFFIX,plexapp.com
+DOMAIN-SUFFIX,provider.plex.tv

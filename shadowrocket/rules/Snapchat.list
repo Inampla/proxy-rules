@@ -1,0 +1,17 @@
+# NAME: Snapchat
+
+DOMAIN,api.snapkit.com
+DOMAIN,ar.snap.com
+DOMAIN,camera-kit-api.snapar.com
+DOMAIN,creators.snap.com
+DOMAIN,impala-media-production.s3.amazonaws.com
+DOMAIN,newsroom.snap.com
+DOMAIN,sdk.snapkit.com
+DOMAIN,snap-design-system.storage.googleapis.com
+DOMAIN,snap-web-chat.appspot.com
+DOMAIN,snap.com
+DOMAIN,web-platform.snap.com
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN-SUFFIX,sc-gw.com
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,snapkit.co

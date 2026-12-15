@@ -1,0 +1,7 @@
+# NAME: LastFM
+
+DOMAIN,lastfm-img.freetls.fastly.net
+DOMAIN,lastfm-img2.akamaized.net
+DOMAIN,lastfm.freetls.fastly.net
+DOMAIN-SUFFIX,audioscrobbler.com
+DOMAIN-SUFFIX,last.fm

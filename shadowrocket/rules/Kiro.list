@@ -1,0 +1,8 @@
+# NAME: Kiro
+
+DOMAIN,desktop-release.q.us-east-1.amazonaws.com
+DOMAIN,kiro-prod-us-east-1.auth.us-east-1.amazoncognito.com
+DOMAIN,q.eu-central-1.amazonaws.com
+DOMAIN,q.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,kiro.aws.dev
+DOMAIN-SUFFIX,kiro.dev

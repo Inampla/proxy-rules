@@ -1,5 +1,4 @@
 # NAME: Chase
-# DESCRIPTION: Supplemental rules for Chase and related JPMorganChase services
 
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,jpmorgan.com
@@ -15,3 +14,11 @@ DOMAIN-SUFFIX,careersatchase.com
 DOMAIN-SUFFIX,morganhealth.com
 # DOMAIN-SUFFIX,chase.ca
 # DOMAIN-SUFFIX,chase.co.uk
+
+DOMAIN,chase.idomoo.com
+DOMAIN,jpmc.fa.oraclecloud.com
+DOMAIN-SUFFIX,chasegetsyoucloser.com
+DOMAIN-SUFFIX,chasetravelcorporatesolutions.com
+DOMAIN-SUFFIX,jpmchase.net
+DOMAIN-SUFFIX,jpmcvideo.com
+DOMAIN-SUFFIX,jpmorganworkplacesolutions.com

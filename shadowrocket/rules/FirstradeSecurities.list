@@ -1,5 +1,7 @@
 # NAME: Firstrade Securities
-# DESCRIPTION: Supplemental rules for Firstrade Securities and related services
 
 DOMAIN-SUFFIX,firstrade.com
 DOMAIN-SUFFIX,firstrade.info
+
+DOMAIN,d4l0yihtmj3iw.cloudfront.net
+DOMAIN-SUFFIX,firstrade.net

@@ -1,0 +1,23 @@
+# NAME: Teams
+
+DOMAIN,teams-client.office.net
+DOMAIN,teams.events.data.microsoft.com
+DOMAIN,teams.office.com
+DOMAIN-SUFFIX,lync.com
+DOMAIN-SUFFIX,skypeforbusiness.com
+DOMAIN-SUFFIX,teams.cdn.live.net
+DOMAIN-SUFFIX,teams.cdn.office.net
+DOMAIN-SUFFIX,teams.cloud.microsoft
+DOMAIN-SUFFIX,teams.live.com
+DOMAIN-SUFFIX,teams.microsoft.com
+DOMAIN-SUFFIX,teams.microsoft.us
+
+IP-CIDR,52.112.0.0/14,no-resolve
+IP-CIDR,52.122.0.0/15,no-resolve
+IP-CIDR,2603:1027::/48,no-resolve
+IP-CIDR,2603:1037::/48,no-resolve
+IP-CIDR,2603:1047::/48,no-resolve
+IP-CIDR,2603:1057::/48,no-resolve
+IP-CIDR,2603:1063::/38,no-resolve
+IP-CIDR,2620:1ec:6::/48,no-resolve
+IP-CIDR,2620:1ec:40::/42,no-resolve

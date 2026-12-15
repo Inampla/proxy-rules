@@ -1,0 +1,7 @@
+# NAME: Substack
+
+DOMAIN,substack-post-media.s3.amazonaws.com
+DOMAIN,substack.statuspage.io
+DOMAIN,substack.zendesk.com
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com
