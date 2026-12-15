@@ -13,12 +13,16 @@ DOMAIN,router.miwifi.com
 DOMAIN,routerlogin.com
 DOMAIN,routerlogin.net
 DOMAIN,setmeup.arubanetworks.com
-DOMAIN,tplinklogin.net
+DOMAIN,tplinkmodem.net
+DOMAIN,tplinkplc.net
+DOMAIN,tplinkrepeater.net
 DOMAIN,tplogin.cn
 DOMAIN,www.asusrouter.com
 DOMAIN,www.miwifi.com
 DOMAIN,www.routerlogin.com
 DOMAIN,www.routerlogin.net
+DOMAIN-SUFFIX,0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
+DOMAIN-SUFFIX,0.in-addr.arpa
 DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,100.100.in-addr.arpa

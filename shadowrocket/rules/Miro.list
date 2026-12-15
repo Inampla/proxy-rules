@@ -1,5 +1,8 @@
 # NAME: Miro
 
+DOMAIN,onlinewhiteboard.com
+DOMAIN,webwhiteboard.com
+DOMAIN-SUFFIX,miro-apps.com
 DOMAIN-SUFFIX,miro.com
 DOMAIN-SUFFIX,mirostatic.com
 DOMAIN-SUFFIX,realtimeboard.com

@@ -3,6 +3,7 @@
 
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,chatgpt.com.cdn.cloudflare.net
+DOMAIN,crixet.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io

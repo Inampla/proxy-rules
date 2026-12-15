@@ -1,6 +1,7 @@
 # NAME: Box
 
 DOMAIN,app.boxenterprise.net
+DOMAIN,box.zendesk.com
 DOMAIN-SUFFIX,box-test.com
 DOMAIN-SUFFIX,box.com
 DOMAIN-SUFFIX,box.net

@@ -6,7 +6,6 @@ DOMAIN,bpapi.apple.com
 DOMAIN,cssubmissions.apple.com
 DOMAIN,developer.apple.com.edgekey.net
 DOMAIN,fba.apple.com
-DOMAIN,iphonesubmissions.apple.com
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,playground-assets-cdn.apple.com

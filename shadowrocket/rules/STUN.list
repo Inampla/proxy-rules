@@ -136,7 +136,6 @@ DOMAIN,stun.kedr.io
 DOMAIN,stun.kitamaebune.com
 DOMAIN,stun.komsa.de
 DOMAIN,stun.kotter.net
-DOMAIN,stun.l.google.com
 DOMAIN,stun.labs.net
 DOMAIN,stun.ladridiricette.it
 DOMAIN,stun.landvast.nl
@@ -337,5 +336,3 @@ DOMAIN,stun1.l.google.com
 DOMAIN,stun2.l.google.com
 DOMAIN,stun3.l.google.com
 DOMAIN,stun4.l.google.com
-
-IP-CIDR,74.125.250.129/32,no-resolve

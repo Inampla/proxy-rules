@@ -1,5 +1,5 @@
 # NAME: DynDNS
-# Includes modified Public Suffix List entries (MPL 2.0). See SOURCES.md.
+# Includes modified Public Suffix List entries (MPL 2.0). See https://publicsuffix.org/list/public_suffix_list.dat
 
 DOMAIN-SUFFIX,at-band-camp.net
 DOMAIN-SUFFIX,ath.cx

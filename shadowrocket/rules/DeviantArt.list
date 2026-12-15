@@ -1,5 +1,7 @@
 # NAME: DeviantArt
 
+DOMAIN,api-da.wixmp.com
 DOMAIN-SUFFIX,da-files.com
 DOMAIN-SUFFIX,deviantart.com
 DOMAIN-SUFFIX,deviantart.net
+DOMAIN-SUFFIX,deviantartsupport.com

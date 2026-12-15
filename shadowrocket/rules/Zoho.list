@@ -7,6 +7,7 @@ DOMAIN,workdrive.zohoexternal.com
 DOMAIN-SUFFIX,zoho.ae
 DOMAIN-SUFFIX,zoho.com
 DOMAIN-SUFFIX,zoho.com.au
+DOMAIN-SUFFIX,zoho.com.cn
 DOMAIN-SUFFIX,zoho.eu
 DOMAIN-SUFFIX,zoho.in
 DOMAIN-SUFFIX,zoho.jp
@@ -17,11 +18,15 @@ DOMAIN-SUFFIX,zohoapis.ae
 DOMAIN-SUFFIX,zohoapis.ca
 DOMAIN-SUFFIX,zohoapis.com
 DOMAIN-SUFFIX,zohoapis.com.au
+DOMAIN-SUFFIX,zohoapis.com.cn
 DOMAIN-SUFFIX,zohoapis.eu
 DOMAIN-SUFFIX,zohoapis.in
 DOMAIN-SUFFIX,zohoapis.jp
 DOMAIN-SUFFIX,zohoapis.sa
+DOMAIN-SUFFIX,zohoassist.com
+DOMAIN-SUFFIX,zohoassist.com.cn
 DOMAIN-SUFFIX,zohocdn.com
+DOMAIN-SUFFIX,zohocdn.com.cn
 DOMAIN-SUFFIX,zohocloud.ca
 DOMAIN-SUFFIX,zohomail.com
 DOMAIN-SUFFIX,zohomail.tools

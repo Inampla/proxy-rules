@@ -2,6 +2,7 @@
 
 DOMAIN,archive.mozilla.org
 DOMAIN,aus5.mozilla.org
+DOMAIN,content-signature-2.cdn.mozilla.net
 DOMAIN,download-installer.cdn.mozilla.net
 DOMAIN,download.cdn.mozilla.net
 DOMAIN,download.mozilla.org
@@ -9,6 +10,8 @@ DOMAIN,firefox-settings-attachments.cdn.mozilla.net
 DOMAIN,ftp.mozilla.org
 DOMAIN,releases.mozilla.org
 DOMAIN,support.mozilla.org
+DOMAIN,tracking-protection.cdn.mozilla.net
+DOMAIN,www.mozilla.org
 DOMAIN-SUFFIX,addons.mozilla.org
 DOMAIN-SUFFIX,firefox-portal-detection.com
 DOMAIN-SUFFIX,firefox.com

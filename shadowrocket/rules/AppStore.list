@@ -1,5 +1,6 @@
 # NAME: AppStore
 
+DOMAIN,api.edu.apple.com
 DOMAIN,api.ent.apple.com
 DOMAIN,api.storekit-sandbox.itunes.apple.com
 DOMAIN,api.storekit.itunes.apple.com
@@ -18,6 +19,7 @@ DOMAIN,se.itunes.apple.com
 DOMAIN,search.itunes.apple.com
 DOMAIN,storekit-sandbox.itunes.apple.com
 DOMAIN,storekit.itunes.apple.com
+DOMAIN,vpp.itunes.apple.com
 DOMAIN-SUFFIX,apps-marketplace.apple.com
 DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,appsto.re

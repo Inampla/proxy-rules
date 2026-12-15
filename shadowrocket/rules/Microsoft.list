@@ -7,6 +7,7 @@ DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
 DOMAIN,img-s-msn-com.akamaized.net
 DOMAIN,mwf-service.akamaized.net
 DOMAIN,officecdn-microsoft-com.akamaized.net
+DOMAIN,portal.partner.microsoftonline.cdnsvc.com
 DOMAIN,statics-marketingsites-eas-ms-com.akamaized.net
 DOMAIN,statics-marketingsites-eus-ms-com.akamaized.net
 DOMAIN,statics-marketingsites-wcus-ms-com.akamaized.net
@@ -230,7 +231,9 @@ DOMAIN-SUFFIX,microsoft.ca
 DOMAIN-SUFFIX,microsoft.cat
 DOMAIN-SUFFIX,microsoft.ch
 DOMAIN-SUFFIX,microsoft.cl
+DOMAIN-SUFFIX,microsoft.cn
 DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoft.com.cn
 DOMAIN-SUFFIX,microsoft.cz
 DOMAIN-SUFFIX,microsoft.de
 DOMAIN-SUFFIX,microsoft.dk
@@ -409,6 +412,8 @@ DOMAIN-SUFFIX,outingsapp.com
 DOMAIN-SUFFIX,outlook.cn
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,outlookmobile.com
+DOMAIN-SUFFIX,partner.microsoftonline-m-i.net.cn
+DOMAIN-SUFFIX,partner.microsoftonline-m.net.cn
 DOMAIN-SUFFIX,passport.net
 DOMAIN-SUFFIX,pbiwebcontent.cn
 DOMAIN-SUFFIX,phonefactor.net

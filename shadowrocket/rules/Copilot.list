@@ -13,6 +13,7 @@ DOMAIN,default.exp-tas.com
 DOMAIN,edgeservices.bing.com
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,m365.cloud.microsoft
+DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
@@ -22,7 +23,11 @@ DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
 DOMAIN,production-copilot-host.webpubsub.azure.com
 DOMAIN,services.bingapis.com
 DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,copilot.ai
 DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,m365copilot.com
+DOMAIN-WILDCARD,copilot-proxy.*.ghe.com
+DOMAIN-WILDCARD,copilot-reports-*.b01.azurefd.net

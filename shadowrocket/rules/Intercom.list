@@ -1,5 +1,7 @@
 # NAME: Intercom
 
+DOMAIN,www.finstatus.com
+DOMAIN-SUFFIX,fin.ai
 DOMAIN-SUFFIX,intercom-attachments-1.com
 DOMAIN-SUFFIX,intercom-attachments-2.com
 DOMAIN-SUFFIX,intercom-attachments-3.com

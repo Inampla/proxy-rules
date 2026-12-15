@@ -1,8 +1,10 @@
 # NAME: Pixiv
 
 DOMAIN-SUFFIX,pixiv-recommend.net
+DOMAIN-SUFFIX,pixiv.co.jp
 DOMAIN-SUFFIX,pixiv.help
 DOMAIN-SUFFIX,pixiv.me
 DOMAIN-SUFFIX,pixiv.net
 DOMAIN-SUFFIX,pixiv.org
+DOMAIN-SUFFIX,pixivision.net
 DOMAIN-SUFFIX,pximg.net

@@ -3,6 +3,7 @@
 DOMAIN,amp.akamaized.net
 DOMAIN,api.npms.io
 DOMAIN,api.statsig.com
+DOMAIN,binaries.prisma.sh
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,c.evidon.com
 DOMAIN,cdn.arkoselabs.com
@@ -16,7 +17,6 @@ DOMAIN,cdn.workos.com
 DOMAIN,cert.int-x3.letsencrypt.org
 DOMAIN,client-api.arkoselabs.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,crls.ssl.com
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN,developers.facebook.com
 DOMAIN,download.oracle.com
@@ -47,7 +47,6 @@ DOMAIN,maven.google.com
 DOMAIN,maven.oracle.com
 DOMAIN,mintlify.b-cdn.net
 DOMAIN,nix-community.github.io
-DOMAIN,ocsp.ssl.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,sdk.iad-01.braze.com
 DOMAIN,setup.workos.com
