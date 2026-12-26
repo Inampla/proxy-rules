@@ -9,19 +9,27 @@ DOMAIN-SUFFIX,amexnetwork.com
 DOMAIN-SUFFIX,resy.com
 DOMAIN-SUFFIX,exploretock.com
 DOMAIN-SUFFIX,tockhq.com
-# DOMAIN-SUFFIX,amex.ca
-# DOMAIN-SUFFIX,americanexpress.com.bh
-# DOMAIN-SUFFIX,americanexpress.com.cn
-# DOMAIN-SUFFIX,americanexpress.co.il
-# DOMAIN-SUFFIX,americanexpress.com.jo
-# DOMAIN-SUFFIX,americanexpress.com.kw
-# DOMAIN-SUFFIX,americanexpress.com.lb
-# DOMAIN-SUFFIX,americanexpress.com.om
-# DOMAIN-SUFFIX,americanexpress.com.qa
-# DOMAIN-SUFFIX,americanexpress.com.sa
-# DOMAIN-SUFFIX,americanexpress.lk
-# DOMAIN-SUFFIX,americanexpress.ch
-# DOMAIN-SUFFIX,americanexpress.com.tr
-# DOMAIN-SUFFIX,americanexpress.ae
+DOMAIN-SUFFIX,amex.ca
+DOMAIN-SUFFIX,americanexpress.com.bh
+DOMAIN-SUFFIX,americanexpress.com.cn
+DOMAIN-SUFFIX,americanexpress.co.il
+DOMAIN-SUFFIX,americanexpress.com.jo
+DOMAIN-SUFFIX,americanexpress.com.kw
+DOMAIN-SUFFIX,americanexpress.com.lb
+DOMAIN-SUFFIX,americanexpress.com.om
+DOMAIN-SUFFIX,americanexpress.com.qa
+DOMAIN-SUFFIX,americanexpress.com.sa
+DOMAIN-SUFFIX,americanexpress.lk
+DOMAIN-SUFFIX,americanexpress.ch
+DOMAIN-SUFFIX,americanexpress.com.tr
+DOMAIN-SUFFIX,americanexpress.ae
 
 DOMAIN,m.amex
+
+# Account, service and API endpoints
+DOMAIN,online.americanexpress.com
+DOMAIN,global.americanexpress.com
+DOMAIN,apigw.americanexpress.com
+DOMAIN,network.americanexpress.com
+DOMAIN,developer.americanexpress.com
+DOMAIN,go.amex

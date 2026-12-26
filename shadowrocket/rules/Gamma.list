@@ -2,3 +2,6 @@
 
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,gamma.site
+
+# Service endpoints
+DOMAIN,public-api.gamma.app

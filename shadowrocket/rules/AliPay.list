@@ -23,3 +23,6 @@ DOMAIN-SUFFIX,antfortune.com
 DOMAIN-SUFFIX,antgroup.com
 DOMAIN-SUFFIX,mybank.cn
 DOMAIN-SUFFIX,sinopayment.com.cn
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,ifaa.org.cn

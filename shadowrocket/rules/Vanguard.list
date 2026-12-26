@@ -5,3 +5,10 @@ DOMAIN-SUFFIX,vanguard.co.uk
 DOMAIN-SUFFIX,vanguard.com
 DOMAIN-SUFFIX,vanguard.com.au
 DOMAIN-SUFFIX,vanguardinvestor.co.uk
+
+# Account, service and API endpoints
+DOMAIN,logon.vanguard.com
+DOMAIN,investor.vanguard.com
+DOMAIN,move-money.web.vanguard.com
+DOMAIN,personal1.vanguard.com
+DOMAIN,web-registration.vanguard.com

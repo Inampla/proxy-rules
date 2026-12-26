@@ -1,3 +1,9 @@
 # NAME: Airwallex
 
 DOMAIN-SUFFIX,airwallex.com
+
+# Account, service and API endpoints
+DOMAIN,api.airwallex.com
+DOMAIN,api.sandbox.airwallex.com
+DOMAIN,security.airwallex.com
+DOMAIN,status.airwallex.com

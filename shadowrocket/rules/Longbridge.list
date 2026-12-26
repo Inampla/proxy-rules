@@ -11,3 +11,14 @@ DOMAIN-SUFFIX,longbridgeapp.com
 DOMAIN-SUFFIX,longbridgehk.com
 DOMAIN-SUFFIX,longportapp.com
 DOMAIN-SUFFIX,wbrks.com
+
+# Account, service and API endpoints
+DOMAIN,app.longbridge.sg
+DOMAIN,open.longbridge.com
+DOMAIN,api.longbridge.com
+DOMAIN,openapi.longbridge.com
+DOMAIN,openapi.longportapp.com
+DOMAIN,openapi-quote.longbridge.com
+DOMAIN,openapi-trade.longbridge.com
+DOMAIN,openapi-quote.longbridge.cn
+DOMAIN,openapi-trade.longbridge.cn

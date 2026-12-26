@@ -10,7 +10,6 @@ DOMAIN,images.plex.tv
 DOMAIN,luma.plex.tv
 DOMAIN,metadata-static.plex.tv
 DOMAIN,notifications.plex.tv
-DOMAIN,plex.tv
 DOMAIN,provider-static.plex.tv
 DOMAIN,pubsub.plex.tv
 DOMAIN,support.plex.tv
@@ -20,3 +19,6 @@ DOMAIN,www.plex.tv
 DOMAIN-SUFFIX,plex.services
 DOMAIN-SUFFIX,plexapp.com
 DOMAIN-SUFFIX,provider.plex.tv
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,plex.tv

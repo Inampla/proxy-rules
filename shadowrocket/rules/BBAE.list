@@ -4,3 +4,7 @@ DOMAIN-SUFFIX,bbae.com
 DOMAIN-SUFFIX,rbsecurities.com
 
 DOMAIN,bbae.sng.link
+
+# Account, service and API endpoints
+DOMAIN,trading.bbae.com
+DOMAIN,www.bbae.com

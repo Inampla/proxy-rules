@@ -1,3 +1,7 @@
 # NAME: OpenRouter
 
 DOMAIN-SUFFIX,openrouter.ai
+
+# Service endpoints
+DOMAIN,eu.openrouter.ai
+DOMAIN,mcp.openrouter.ai

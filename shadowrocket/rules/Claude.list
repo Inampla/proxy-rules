@@ -1,12 +1,20 @@
 # NAME: Claude
-
+# Login, browser verification, app delivery, MCP and artifacts
+DOMAIN,anthropic.auth0.com
+DOMAIN,cdn.auth0.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,claude.ai.cdn.cloudflare.net
+DOMAIN,code.claude.com
+DOMAIN,docs.claude.com
+DOMAIN,downloads.claude.ai
+DOMAIN,assets.claude.ai
+DOMAIN,assets.claude.com
+DOMAIN,bridge.claudeusercontent.com
+DOMAIN-SUFFIX,frame.claudeusercontent.com
 DOMAIN,claude-code.mintlify.site
 DOMAIN,o1158394.ingest.us.sentry.io
-DOMAIN,servd-anthropic-website.b-cdn.net
-DOMAIN-SUFFIX,ant.dev
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,anthropic.team
-DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.app
@@ -20,3 +28,22 @@ DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,claudeusercontent.com
+
+# Persona hosted verification and SDK. Other services on these hosts share the first matching policy.
+DOMAIN,inquiry.withpersona.com
+DOMAIN,cdn.withpersona.com
+
+# Claude Desktop and live previews
+DOMAIN,a.claude.ai
+DOMAIN-SUFFIX,livepreview.claude.ai
+DOMAIN-SUFFIX,livepreview.claude.app
+
+# Help, learning and service status
+DOMAIN,support.claude.com
+DOMAIN,academy.claude.com
+DOMAIN,status.claude.com
+
+# Sign-in challenge scripts and API
+DOMAIN,js.hcaptcha.com
+DOMAIN,api.hcaptcha.com
+DOMAIN,newassets.hcaptcha.com

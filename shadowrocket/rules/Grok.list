@@ -1,0 +1,32 @@
+# NAME: Grok
+
+# Shared sign-in and OAuth
+DOMAIN,accounts.spacexsi.com
+DOMAIN,accounts.x.ai
+DOMAIN,auth.grok.com
+DOMAIN,auth.grokusercontent.com
+DOMAIN,auth.grokipedia.com
+DOMAIN,authenticator.cursor.sh
+DOMAIN,auth.x.ai
+DOMAIN,auth.spacexsi.com
+
+# API, WebSockets, content and documentation
+DOMAIN,api.x.ai
+DOMAIN,api.grok.com
+DOMAIN,cli-chat-proxy.grok.com
+DOMAIN,code.grok.com
+DOMAIN,assets.grok.com
+DOMAIN,cdn.grok.com
+DOMAIN,assets.grokusercontent.com
+DOMAIN,artifacts.grokusercontent.com
+DOMAIN,mcp-sandbox.grokusercontent.com
+DOMAIN,media.x.ai
+DOMAIN,console.x.ai
+DOMAIN,docs.grok.com
+DOMAIN,grok.x.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.me

@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
+
+# Service endpoints
+DOMAIN,api.replicate.com
+DOMAIN,cdn.replicate.com
+DOMAIN,fonts.replicateassets.com
+DOMAIN,static.replicateassets.com

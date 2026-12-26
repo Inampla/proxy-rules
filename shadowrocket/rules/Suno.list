@@ -2,3 +2,7 @@
 
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
+
+# Service endpoints
+DOMAIN,cdn-o.suno.com
+DOMAIN,cdn2.suno.ai

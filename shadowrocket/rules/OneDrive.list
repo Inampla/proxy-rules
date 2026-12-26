@@ -1,14 +1,9 @@
 # NAME: OneDrive
 
 DOMAIN,favorites.live.com
-DOMAIN,odc.officeapps.live.com
-DOMAIN,oneclient.sfx.ms
 DOMAIN,p.sfx.ms
-DOMAIN,photos.live.com
 DOMAIN,skyapi.live.net
 DOMAIN,skydrive.live.com
-DOMAIN,skydrive.wns.windows.com
-DOMAIN,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,docs.live.net
@@ -28,6 +23,19 @@ DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,storage.live.com
 DOMAIN-SUFFIX,storage.msn.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,oneclient.sfx.ms
+DOMAIN-SUFFIX,photos.live.com
+DOMAIN-SUFFIX,skydrive.wns.windows.com
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
+
+# Consumer OneDrive APIs and settings. Shared Microsoft sign-in stays with Microsoft.
+DOMAIN,snapi.live.net
+DOMAIN,api.live.net
+DOMAIN,apis.live.net
+DOMAIN,policies.live.net
+DOMAIN,settings.live.net
 
 IP-CIDR,13.107.136.0/22,no-resolve
 IP-CIDR,40.108.128.0/17,no-resolve

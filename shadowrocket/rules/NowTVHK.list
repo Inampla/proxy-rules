@@ -11,3 +11,10 @@ DOMAIN-SUFFIX,now-tv.com
 DOMAIN-SUFFIX,nowplayer.now.com
 DOMAIN-SUFFIX,nowtv.hk
 DOMAIN-SUFFIX,nowtv.now.com
+
+# Now TV and Now E
+DOMAIN-SUFFIX,now.com
+DOMAIN-SUFFIX,nowe.com
+DOMAIN-SUFFIX,now.com.hk
+DOMAIN-SUFFIX,nowe.hk
+DOMAIN-SUFFIX,now-ashare.com

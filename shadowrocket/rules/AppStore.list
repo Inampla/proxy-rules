@@ -32,3 +32,7 @@ DOMAIN-SUFFIX,init.itunes.apple.com
 DOMAIN-SUFFIX,storekit-sandbox.apple.com
 DOMAIN-SUFFIX,storekit.apple.com
 DOMAIN-WILDCARD,p*-buy.itunes.apple.com
+
+# App Store Server API
+DOMAIN,api.storekit.apple.com
+DOMAIN,api.storekit-sandbox.apple.com

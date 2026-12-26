@@ -126,3 +126,7 @@ DOMAIN-SUFFIX,walletconnect.org
 DOMAIN-SUFFIX,web3modal.org
 DOMAIN-SUFFIX,wintermute.com
 DOMAIN-SUFFIX,zapper.fi
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.im

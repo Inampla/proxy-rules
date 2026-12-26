@@ -1,5 +1,7 @@
 # NAME: GitBook
 
-DOMAIN,gitbook.zendesk.com
 DOMAIN-SUFFIX,gitbook.com
 DOMAIN-SUFFIX,gitbook.io
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,gitbook.zendesk.com

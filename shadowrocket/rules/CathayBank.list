@@ -4,3 +4,6 @@ DOMAIN-SUFFIX,cathaybank.com
 DOMAIN-SUFFIX,cathaygeneralbancorp.com
 
 DOMAIN,cathaybusinessonlinebanking.ebanking-services.com
+
+# Account, service and API endpoints
+DOMAIN,digital.cathaybank.com

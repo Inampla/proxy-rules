@@ -2,3 +2,8 @@
 
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,udify.app
+
+# Service endpoints
+DOMAIN,cloud.dify.ai
+DOMAIN,api.dify.ai
+DOMAIN,marketplace.dify.ai

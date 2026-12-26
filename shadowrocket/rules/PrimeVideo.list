@@ -30,3 +30,6 @@ DOMAIN-SUFFIX,primevideo.info
 DOMAIN-SUFFIX,primevideo.org
 DOMAIN-SUFFIX,primevideo.tv
 DOMAIN-SUFFIX,pv-cdn.net
+
+# Restored from main (d2fb0c9).
+DOMAIN,www.amazon.com

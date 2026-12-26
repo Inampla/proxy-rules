@@ -1,0 +1,9 @@
+# NAME: Monzo
+
+DOMAIN,auth.monzo.com
+DOMAIN,api.monzo.com
+DOMAIN,web.monzo.com
+DOMAIN,webviews.monzo.com
+DOMAIN,static-assets.monzo.com
+
+DOMAIN-SUFFIX,monzo.com

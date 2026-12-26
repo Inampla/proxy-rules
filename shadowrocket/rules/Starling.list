@@ -1,0 +1,8 @@
+# NAME: Starling Bank
+
+DOMAIN,app.starlingbank.com
+DOMAIN,api.starlingbank.com
+DOMAIN,developer.starlingbank.com
+DOMAIN,starlingbank.statuspage.io
+
+DOMAIN-SUFFIX,starlingbank.com

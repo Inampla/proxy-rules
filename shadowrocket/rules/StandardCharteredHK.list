@@ -1,0 +1,11 @@
+# NAME: Standard Chartered Hong Kong
+# Some hosts are shared across regions. A domain rule cannot distinguish URL paths.
+
+DOMAIN,www.sc.com
+DOMAIN,retail.sc.com
+DOMAIN,av.sc.com
+DOMAIN,wealth.sc.com
+DOMAIN,online.forms.standardchartered.com
+DOMAIN,s2b.standardchartered.com
+
+DOMAIN-SUFFIX,standardchartered.com.hk

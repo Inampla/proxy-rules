@@ -1,0 +1,9 @@
+# NAME: NatWest
+
+DOMAIN,www.onlinebanking.natwest.com
+DOMAIN,personal.secure1.natwest.com
+DOMAIN,invest.natwest.com
+
+DOMAIN-SUFFIX,natwest.com
+DOMAIN-SUFFIX,natwestgroup.com
+DOMAIN-SUFFIX,natwestinternational.com

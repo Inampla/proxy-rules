@@ -1,8 +1,6 @@
 # NAME: Cisco
 
-DOMAIN,cisco.evergage.com
 DOMAIN,ciscocx.qualtrics.com
-DOMAIN,ciscolivehls-i.akamaihd.net
 DOMAIN-SUFFIX,academynetriders.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,appdynamics.co.uk
@@ -113,3 +111,20 @@ DOMAIN-SUFFIX,webexcontent.com
 DOMAIN-SUFFIX,whyiwantciscotelepresence.com
 DOMAIN-SUFFIX,wifi-mx.com
 DOMAIN-SUFFIX,youtubecisco.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,cisco.evergage.com
+DOMAIN-SUFFIX,ciscoconnectcloud.net
+DOMAIN-SUFFIX,ciscoconnectcloud.org
+DOMAIN-SUFFIX,ciscojabbervideo.net
+DOMAIN-SUFFIX,ciscolivehls-i.akamaihd.net
+DOMAIN-SUFFIX,cisconetspace.com
+DOMAIN-SUFFIX,cisconetspace.info
+DOMAIN-SUFFIX,cisconetspace.net
+DOMAIN-SUFFIX,ciscopowercube.com
+DOMAIN-SUFFIX,ciscosoftware.com
+DOMAIN-SUFFIX,connect-in-canada.com
+DOMAIN-SUFFIX,mcisco.com
+DOMAIN-SUFFIX,parstream.net
+DOMAIN-SUFFIX,parstream.org
+DOMAIN-SUFFIX,webex.com.cn

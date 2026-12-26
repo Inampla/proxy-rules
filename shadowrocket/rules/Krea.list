@@ -2,3 +2,6 @@
 
 DOMAIN,krea.mintlify.site
 DOMAIN-SUFFIX,krea.ai
+
+# Service endpoints
+DOMAIN,api.krea.ai

@@ -3,3 +3,8 @@
 DOMAIN,payoneer.custhelp.com
 DOMAIN,payoneer.widget.custhelp.com
 DOMAIN-SUFFIX,payoneer.com
+
+# Account, service and API endpoints
+DOMAIN,login.payoneer.com
+DOMAIN,myaccount.payoneer.com
+DOMAIN,account.payoneer.com

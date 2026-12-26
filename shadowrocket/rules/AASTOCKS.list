@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,aastocks.com
 DOMAIN-SUFFIX,aastocks.com.cn
+
+# Account, service and API endpoints
+DOMAIN,accounts.aastocks.com
+DOMAIN,logon.aastocks.com
+DOMAIN,chartdata1.aastocks.com
+DOMAIN,webchart.aastocks.com

@@ -34,3 +34,8 @@ DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchcon.com
 DOMAIN-SUFFIX,twitchsvc.net
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,twitch-ext.rootonline.de
+DOMAIN-KEYWORD,ttvnw
+IP-CIDR,2402:2a80::/32,no-resolve

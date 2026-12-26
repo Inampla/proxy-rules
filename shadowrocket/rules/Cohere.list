@@ -3,3 +3,6 @@
 DOMAIN,cohere.for.ai
 DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,cohere.com
+
+# Service endpoints
+DOMAIN,dashboard.cohere.com

@@ -9,3 +9,14 @@ DOMAIN-SUFFIX,uob.co.th
 DOMAIN-SUFFIX,uob.com.my
 DOMAIN-SUFFIX,uob.com.sg
 DOMAIN-SUFFIX,uob.com.vn
+
+# Account, service and API endpoints
+DOMAIN,pib.uob.com.sg
+DOMAIN,ocoe.uob.com.sg
+DOMAIN,secure.uobam.com.sg
+
+# Additional service domains
+DOMAIN-SUFFIX,uobgroup.com
+DOMAIN-SUFFIX,uobam.com.sg
+DOMAIN-SUFFIX,uobchina.com.cn
+DOMAIN-SUFFIX,uobglobal.com

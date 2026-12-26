@@ -11,3 +11,7 @@ DOMAIN,tv.apple.com.edgekey.net
 DOMAIN,tv.applemusic.com
 DOMAIN,uts-api.itunes.apple.com
 DOMAIN-SUFFIX,tv.apple.com
+
+# Restored from main (d2fb0c9).
+USER-AGENT,AppleTV*
+USER-AGENT,com.apple.tv*

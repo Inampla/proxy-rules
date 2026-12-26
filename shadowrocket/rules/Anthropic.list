@@ -1,15 +1,22 @@
 # NAME: Anthropic
-
-DOMAIN,claude-code.mintlify.site
+# Identity, API and content origins
+DOMAIN,api.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN,identity.anthropic.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,assets-proxy.anthropic.com
+DOMAIN,a-cdn.anthropic.com
+DOMAIN,s-cdn.anthropic.com
+DOMAIN,docs.anthropic.com
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,anthropic.imgix.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antspace.dev
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.app
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claude.dev
-DOMAIN-SUFFIX,claudemcpclient.com
-DOMAIN-SUFFIX,claudemcpcontent.com
-DOMAIN-SUFFIX,claudeusercontent.com
+
+# Enterprise MCP tunnel WebSockets
+DOMAIN,elm.relay.anthropic.com
+DOMAIN,maple.relay.anthropic.com

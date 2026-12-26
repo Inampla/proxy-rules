@@ -3,3 +3,8 @@
 DOMAIN-SUFFIX,hkex.com.hk
 DOMAIN-SUFFIX,hkexgroup.com
 DOMAIN-SUFFIX,hkexnews.hk
+
+# Account, service and API endpoints
+DOMAIN,connect.hkex.com.hk
+DOMAIN,sc.hkex.com.hk
+DOMAIN,www.hkexnews.hk

@@ -6,3 +6,8 @@ DOMAIN,q.eu-central-1.amazonaws.com
 DOMAIN,q.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,kiro.aws.dev
 DOMAIN-SUFFIX,kiro.dev
+
+# Service endpoints
+DOMAIN,app.kiro.dev
+DOMAIN,cli.kiro.dev
+DOMAIN,prod.download.cli.kiro.dev

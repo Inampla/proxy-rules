@@ -1,6 +1,5 @@
 # NAME: Xbox
 
-DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
 DOMAIN,prodforza.blob.core.windows.net
 DOMAIN,store-images.s-microsoft.com
 DOMAIN-SUFFIX,beth.games
@@ -47,3 +46,6 @@ DOMAIN-SUFFIX,xboxservice.com
 DOMAIN-SUFFIX,xboxservices.com
 DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net

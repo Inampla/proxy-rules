@@ -1,9 +1,6 @@
 # NAME: GitHub
 
 DOMAIN,github-api.arkoselabs.com
-DOMAIN,github-atom-io-herokuapp-com.freetls.fastly.net
-DOMAIN,github-avatars.oss-cn-hongkong.aliyuncs.com
-DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
 DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
@@ -182,6 +179,19 @@ DOMAIN-SUFFIX,octocaptcha.com
 DOMAIN-SUFFIX,opensource.guide
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,thegithubshop.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
+DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
+DOMAIN-SUFFIX,rawgit.com
+DOMAIN-SUFFIX,rawgithub.com
+
+# GitHub authentication, API and account resources
+DOMAIN,api.github.com
+DOMAIN,api.mcp.github.com
+DOMAIN,github.githubassets.com
+DOMAIN,avatars.githubusercontent.com
 
 IP-CIDR,4.149.173.80/28,no-resolve
 IP-CIDR,4.158.254.48/28,no-resolve

@@ -3,3 +3,11 @@
 DOMAIN,comfyanonymous.github.io
 DOMAIN,dreamboothy.firebaseapp.com
 DOMAIN-SUFFIX,comfy.org
+
+# Service endpoints
+DOMAIN,api.comfy.org
+DOMAIN,cloud.comfy.org
+DOMAIN,app.comfy.org
+DOMAIN,platform.comfy.org
+DOMAIN-SUFFIX,comfyci.org
+DOMAIN-SUFFIX,comfyregistry.org

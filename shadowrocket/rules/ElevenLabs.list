@@ -5,3 +5,8 @@ DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
 DOMAIN-SUFFIX,elevenmusic.io
 DOMAIN-SUFFIX,elevenreader.io
+
+# Service endpoints
+DOMAIN,api.us.elevenlabs.io
+DOMAIN,api.elevenlabs.io
+DOMAIN,eleven-public-cdn.elevenlabs.io

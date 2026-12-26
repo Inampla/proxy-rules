@@ -19,7 +19,6 @@ DOMAIN,ota.googlezip.net
 DOMAIN,play-apps-download.googleusercontent.com
 DOMAIN,playdeveloperreporting.googleapis.com
 DOMAIN,playintegrity.googleapis.com
-DOMAIN,redirector.gvt1.com
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
@@ -31,3 +30,6 @@ DOMAIN-SUFFIX,play-lh.googleusercontent.com
 DOMAIN-SUFFIX,play.google.com
 DOMAIN-SUFFIX,play.googleapis.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,redirector.gvt1.com

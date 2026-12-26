@@ -13,3 +13,7 @@ DOMAIN,bmo.bynder.com
 DOMAIN,bmoharris.ecx.seic.com
 DOMAIN-SUFFIX,bmofamilyoffice.com
 DOMAIN-SUFFIX,dinersclubus.com
+
+# Account, service and API endpoints
+DOMAIN,www.bmo.com
+DOMAIN,www1.bmo.com

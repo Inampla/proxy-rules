@@ -1,0 +1,8 @@
+# NAME: VercelAI
+
+DOMAIN,ai-gateway.vercel.sh
+DOMAIN,api.v0.dev
+DOMAIN,api.enterprise.v0.dev
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,ai-sdk.dev

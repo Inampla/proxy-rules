@@ -94,3 +94,7 @@ DOMAIN-SUFFIX,ingka-system.cn
 DOMAIN-SUFFIX,ingka.com
 DOMAIN-SUFFIX,ingka.dev
 DOMAIN-SUFFIX,ingkacentres.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,ikea.co.pl
+DOMAIN-SUFFIX,ikea.com.in

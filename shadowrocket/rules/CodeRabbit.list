@@ -3,3 +3,9 @@
 DOMAIN,coderabbit.gallery.vsassets.io
 DOMAIN,coderabbit.gallerycdn.vsassets.io
 DOMAIN-SUFFIX,coderabbit.ai
+
+# Service endpoints
+DOMAIN,app.coderabbit.ai
+
+# Documentation assets
+DOMAIN,coderabbit.mintlify.site

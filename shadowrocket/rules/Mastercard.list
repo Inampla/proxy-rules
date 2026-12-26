@@ -20,3 +20,7 @@ DOMAIN-SUFFIX,mastercardconnect.com
 DOMAIN-SUFFIX,mastercardservices.com
 DOMAIN-SUFFIX,mycardbenefits.com
 DOMAIN-SUFFIX,priceless.com
+
+# Account, service and API endpoints
+DOMAIN,developer.mastercard.com
+DOMAIN,api.mastercard.com

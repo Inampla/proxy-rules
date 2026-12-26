@@ -2,8 +2,8 @@
 
 DOMAIN-SUFFIX,capitalone.com
 DOMAIN-SUFFIX,capitalonegslbex.com
-# DOMAIN-SUFFIX,capitalone.ca
-# DOMAIN-SUFFIX,capitalone.co.uk
+DOMAIN-SUFFIX,capitalone.ca
+DOMAIN-SUFFIX,capitalone.co.uk
 DOMAIN-SUFFIX,capitalonetravel.com
 DOMAIN-SUFFIX,capitaloneshopping.com
 DOMAIN-SUFFIX,capitaloneoffers.com
@@ -22,3 +22,9 @@ DOMAIN-SUFFIX,capitaloneventures.com
 DOMAIN-SUFFIX,capitalone.science
 
 DOMAIN,capitalonetravel.smart.link
+
+# Account, service and API endpoints
+DOMAIN,verified.capitalone.com
+DOMAIN,deviceinfo.capitalone.com
+DOMAIN,myaccount.capitalone.co.uk
+DOMAIN,developer.capitalone.com

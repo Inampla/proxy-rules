@@ -32,3 +32,6 @@ DOMAIN-SUFFIX,samsungqbe.com
 DOMAIN-SUFFIX,samsungrs.com
 DOMAIN-SUFFIX,smartthings.com
 DOMAIN-SUFFIX,xn--cg4bki
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,anrdoezrs.net

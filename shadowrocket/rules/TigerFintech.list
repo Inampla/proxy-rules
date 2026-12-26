@@ -20,3 +20,15 @@ DOMAIN-SUFFIX,tigertcp.cn
 DOMAIN-SUFFIX,tigertrade.app
 DOMAIN-SUFFIX,tigr.link
 DOMAIN-SUFFIX,xiaohu8.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,iotaskyt.com
+DOMAIN-SUFFIX,iotaskyty.com
+DOMAIN-SUFFIX,zhijianfengyi.cn
+
+# Account, service and API endpoints
+DOMAIN,openapi.tigerfintech.com
+DOMAIN,developer.tigerbrokers.com.sg
+DOMAIN,developer.itigerup.com
+DOMAIN,quant.itigerup.com
+DOMAIN,download.tigerfintech.com

@@ -1,3 +1,9 @@
 # NAME: Gemini Extra
 
 DOMAIN,aistudio.google.com
+
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.googleapis.com
+DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,preprod-daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN-SUFFIX,ai.dev

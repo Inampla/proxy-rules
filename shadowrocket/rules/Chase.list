@@ -12,8 +12,7 @@ DOMAIN-SUFFIX,chasecardbenefits.com
 DOMAIN-SUFFIX,chasepaymentech.com
 DOMAIN-SUFFIX,careersatchase.com
 DOMAIN-SUFFIX,morganhealth.com
-# DOMAIN-SUFFIX,chase.ca
-# DOMAIN-SUFFIX,chase.co.uk
+DOMAIN-SUFFIX,chase.ca
 
 DOMAIN,chase.idomoo.com
 DOMAIN,jpmc.fa.oraclecloud.com
@@ -22,3 +21,16 @@ DOMAIN-SUFFIX,chasetravelcorporatesolutions.com
 DOMAIN-SUFFIX,jpmchase.net
 DOMAIN-SUFFIX,jpmcvideo.com
 DOMAIN-SUFFIX,jpmorganworkplacesolutions.com
+
+# Account, service and API endpoints
+DOMAIN,secure.chase.com
+DOMAIN,secure03b.chase.com
+DOMAIN,secure05b.chase.com
+DOMAIN,account.chase.com
+DOMAIN,apix.chase.com
+DOMAIN,cccapi.chase.com
+DOMAIN,publicapi.chase.com
+DOMAIN,publicapi.jpmchase.net
+DOMAIN,secure.paymentech.com
+DOMAIN,developer.payments.jpmorgan.com
+DOMAIN,mychase.ca

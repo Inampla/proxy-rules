@@ -29,3 +29,12 @@ DOMAIN,bybit.ada.support
 # DOMAIN-SUFFIX,bybit.id
 
 DOMAIN-SUFFIX,bybit.org
+
+# Public API hosts for regional accounts
+DOMAIN,api.bybit.com
+DOMAIN,api.bybit.ae
+DOMAIN,api.bybit.eu
+DOMAIN,api.bybit.id
+DOMAIN,api.bybit.kz
+DOMAIN,api.bybit.tr
+DOMAIN,api.bybitgeorgia.ge

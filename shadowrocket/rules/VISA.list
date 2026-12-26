@@ -158,3 +158,16 @@ DOMAIN-SUFFIX,visasavingsedge.ca
 DOMAIN-SUFFIX,visasignaturehotels.com
 DOMAIN-SUFFIX,visasoutheasteurope.com
 DOMAIN-SUFFIX,visb.org
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,visa.com.dm
+
+# Account, service and API endpoints
+DOMAIN,api.visa.com
+DOMAIN,cert.api.visa.com
+DOMAIN,sandbox.api.visa.com
+DOMAIN,developer.visa.com
+DOMAIN,cdn.visa.com
+
+# Additional service domains
+DOMAIN-SUFFIX,visa.com.mt

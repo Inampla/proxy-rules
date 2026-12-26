@@ -1,0 +1,22 @@
+# NAME: Moomoo / Futu
+
+DOMAIN,api.moomoo.com
+DOMAIN,api.futunn.com
+DOMAIN,passport.moomoo.com
+DOMAIN,passport.futunn.com
+DOMAIN,openaccount.us.moomoo.com
+DOMAIN,openaccount.sg.moomoo.com
+DOMAIN,openaccount.ca.moomoo.com
+DOMAIN,openapi.moomoo.com
+DOMAIN,funding.us.moomoo.com
+DOMAIN,deposit.sg.moomoo.com
+DOMAIN,deposit.ca.moomoo.com
+DOMAIN,cdnquote.moomoo.com
+DOMAIN,cdn.futustatic.com
+
+DOMAIN-SUFFIX,moomoo.com
+DOMAIN-SUFFIX,moomooapp.com
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futuhk.com
+DOMAIN-SUFFIX,futuholdings.com
+DOMAIN-SUFFIX,futustatic.com

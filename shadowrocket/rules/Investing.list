@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,forexpros.com
 DOMAIN-SUFFIX,investing.com
+
+# Account, service and API endpoints
+DOMAIN,api.investing.com
+DOMAIN,auth.api.investing.com
+DOMAIN,endpoints.investing.com
+DOMAIN,cdn.investing.com

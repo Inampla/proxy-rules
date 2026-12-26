@@ -5,3 +5,23 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
+
+# Web sign-in, API, search and documentation
+DOMAIN,www.perplexity.ai
+DOMAIN,api.perplexity.ai
+DOMAIN,console.perplexity.ai
+DOMAIN,docs.perplexity.ai
+DOMAIN,community.perplexity.ai
+DOMAIN,research.perplexity.ai
+DOMAIN,suggest.perplexity.ai
+DOMAIN,perplexity.mintlify.site
+
+# Public assets and code interpreter files
+DOMAIN,ppl-ai-public.s3.amazonaws.com
+DOMAIN,ppl-ai-code-interpreter-files.s3.amazonaws.com
+
+# Web assets and services
+DOMAIN,pplx-next-static-public.perplexity.ai
+DOMAIN,labs.perplexity.ai
+DOMAIN,sonar.perplexity.ai
+DOMAIN,status.perplexity.com

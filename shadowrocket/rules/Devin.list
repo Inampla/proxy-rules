@@ -3,3 +3,11 @@
 DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,devinapps.com
 DOMAIN-SUFFIX,devinenterprise.com
+
+# Service endpoints
+DOMAIN,api.devin.ai
+DOMAIN,app.devin.ai
+DOMAIN,app.devinenterprise.com
+DOMAIN,api.devinenterprise.com
+DOMAIN-SUFFIX,deepwiki.com
+DOMAIN-SUFFIX,deepwiki.org

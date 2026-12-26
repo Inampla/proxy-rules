@@ -1,3 +1,7 @@
 # NAME: Bank of China (Hong Kong)
 
 DOMAIN-SUFFIX,bochk.com
+
+# Account, service and API endpoints
+DOMAIN,transaction.bochk.com
+DOMAIN,www.bochk.com

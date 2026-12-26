@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,aboutrobinhood.com
 DOMAIN-SUFFIX,robinhood.com
+
+# Account, service and API endpoints
+DOMAIN,auth.robinhood.com
+DOMAIN,api.robinhood.com
+DOMAIN,cdn.robinhood.com
+DOMAIN,applink.robinhood.com

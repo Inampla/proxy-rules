@@ -2,3 +2,6 @@
 
 DOMAIN,cline.ghost.io
 DOMAIN-SUFFIX,cline.bot
+
+# Service endpoints
+DOMAIN,app.cline.bot

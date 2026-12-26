@@ -1,5 +1,4 @@
 # NAME: OpenAI
-# Voice IPs from OpenAI, 2026-12-11.
 
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,chatgpt.com.cdn.cloudflare.net
@@ -11,10 +10,8 @@ DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openai.com.cdn.cloudflare.net
 DOMAIN,openai.qualtrics.com
-DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,chat.com
@@ -30,6 +27,72 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-WILDCARD,chatgpt-async-webps-prod-*-*.webpubsub.azure.com
 
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-KEYWORD,openaicom-api
+
+# Sign-in, SSO and first-party aliases
+DOMAIN,auth.openai.com
+DOMAIN,auth0.openai.com
+DOMAIN,setup.auth.openai.com
+DOMAIN,login.openai.com
+DOMAIN,auth.openai.com.cdn.cloudflare.net
+DOMAIN,auth0.openai.com.cdn.cloudflare.net
+DOMAIN,login.openai.com.cdn.cloudflare.net
+
+# Web, API, mobile, desktop and WebSocket endpoints
+DOMAIN,chat.openai.com
+DOMAIN,api.openai.com
+DOMAIN,platform.openai.com
+DOMAIN,cdn.openai.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,cdn.platform.openai.com
+DOMAIN,android.chat.openai.com
+DOMAIN,desktop.chat.openai.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,tcr9i.chat.openai.com
+DOMAIN,ws.chatgpt.com
+DOMAIN-SUFFIX,openaifoundation.org
+DOMAIN-SUFFIX,openai.org
+
+DOMAIN,ab.chatgpt.com
+DOMAIN,webrtc.chatgpt.com
+DOMAIN,realtime.chatgpt.com
+DOMAIN,sora.chatgpt.com
+DOMAIN,videos.openai.com
+
+# Shared sign-in resources. Keep OpenAI ahead of other AI lists.
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+DOMAIN,cdn.auth0.com
+DOMAIN,cdn.arkoselabs.com
+DOMAIN,client-api.arkoselabs.com
+
+# Persona hosted verification and SDK. Other services on these hosts share the first matching policy.
+DOMAIN,inquiry.withpersona.com
+DOMAIN,cdn.withpersona.com
+
+# File delivery, static assets and developer services
+DOMAIN,cdn.oaistatic.com
+DOMAIN,files.oaiusercontent.com
+DOMAIN,operator.chatgpt.com
+DOMAIN,developers.openai.com
+DOMAIN,help.openai.com
+
+# Azure OpenAI service endpoints
+DOMAIN-SUFFIX,openai.azure.com
+
+# Voice IPs from OpenAI. Verified against the published list on 2026-12-24.
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve
 IP-CIDR,4.151.50.34/32,no-resolve
@@ -889,3 +952,7 @@ IP-CIDR,191.233.251.27/32,no-resolve
 IP-CIDR,191.235.98.189/32,no-resolve
 IP-CIDR,191.235.237.21/32,no-resolve
 IP-CIDR,191.239.243.128/32,no-resolve
+
+# Legacy addresses shared with Copilot in main (d2fb0c9). OpenAI matched first. Separate from the official voice ranges above.
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve

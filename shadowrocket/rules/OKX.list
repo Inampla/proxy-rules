@@ -11,3 +11,10 @@ DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okxwallet.com
 DOMAIN-SUFFIX,xlayer.tech
+
+# Trading and market data APIs
+DOMAIN,openapi.okx.com
+DOMAIN,ws.okx.com
+DOMAIN,my.okx.com
+DOMAIN,us.okx.com
+DOMAIN,eea.okx.com

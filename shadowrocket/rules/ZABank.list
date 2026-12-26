@@ -3,3 +3,13 @@
 DOMAIN,bank-invest.za.group
 DOMAIN,business-internet-banking.za.group
 DOMAIN-SUFFIX,bank.za.group
+
+# Account, service and API endpoints
+DOMAIN,athena.za.group
+DOMAIN,broker.za.group
+DOMAIN,cdn.za.group
+DOMAIN,invest.za.group
+DOMAIN,wbs.za.group
+DOMAIN,wms.za.group
+DOMAIN,xman-xflow-sdk.za.group
+DOMAIN,developer.bank.za.group

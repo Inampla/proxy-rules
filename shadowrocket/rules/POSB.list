@@ -1,0 +1,6 @@
+# NAME: POSB
+# DBS provides the shared internet banking portal. See DBS.list.
+
+DOMAIN,www.posb.com.sg
+
+DOMAIN-SUFFIX,posb.com.sg

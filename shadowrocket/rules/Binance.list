@@ -44,3 +44,18 @@ DOMAIN-SUFFIX,saasexch.co
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.info
 DOMAIN-SUFFIX,saasexch.io
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,appsflayer.com
+DOMAIN-SUFFIX,bnappzh.co
+
+# Trading and market data APIs
+DOMAIN,api.binance.com
+DOMAIN,api-gcp.binance.com
+DOMAIN,api1.binance.com
+DOMAIN,api2.binance.com
+DOMAIN,api3.binance.com
+DOMAIN,api4.binance.com
+DOMAIN,data-api.binance.vision
+DOMAIN,data-stream.binance.vision
+DOMAIN,stream.binance.com

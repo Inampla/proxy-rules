@@ -4,3 +4,8 @@ DOMAIN-SUFFIX,etoro.com
 DOMAIN-SUFFIX,etoropartners.com
 DOMAIN-SUFFIX,etorostatic.com
 DOMAIN-SUFFIX,etorox.com
+
+# Account, service and API endpoints
+DOMAIN,api.etoro.com
+DOMAIN,api-portal.etoro.com
+DOMAIN,etoro-cdn.etorostatic.com

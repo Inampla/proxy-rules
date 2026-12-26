@@ -2,3 +2,7 @@
 
 DOMAIN,cerebras.net
 DOMAIN-SUFFIX,cerebras.ai
+
+# Service endpoints
+DOMAIN,api.cerebras.ai
+DOMAIN,cloud.cerebras.ai

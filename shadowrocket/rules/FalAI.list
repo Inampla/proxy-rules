@@ -5,3 +5,8 @@ DOMAIN-SUFFIX,fal.ai
 DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,genmedia.sh
+
+# Queue, API and media
+DOMAIN,queue.fal.run
+DOMAIN,rest.fal.ai
+DOMAIN,v3.fal.media

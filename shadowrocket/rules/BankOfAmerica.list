@@ -13,3 +13,10 @@ DOMAIN-SUFFIX,ustrust.com
 DOMAIN-SUFFIX,works.com
 
 DOMAIN-SUFFIX,bac-assets.com
+
+# Account, service and API endpoints
+DOMAIN,secure.bankofamerica.com
+DOMAIN,online.cashpro.bankofamerica.com
+DOMAIN,business.bankofamerica.com
+DOMAIN,secure2.bac-assets.com
+DOMAIN,api2.bac-assets.com

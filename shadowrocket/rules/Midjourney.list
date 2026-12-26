@@ -1,3 +1,8 @@
 # NAME: Midjourney
 
 DOMAIN-SUFFIX,midjourney.com
+
+# Web app, media and service status
+DOMAIN,www.midjourney.com
+DOMAIN,cdn.midjourney.com
+DOMAIN,status.midjourney.com

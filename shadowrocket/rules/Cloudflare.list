@@ -57,6 +57,10 @@ DOMAIN-SUFFIX,warp.app
 DOMAIN-SUFFIX,warp.plus
 DOMAIN-SUFFIX,workers.dev
 
+# Restored from main (d2fb0c9).
+DOMAIN,static.cloudflareinsights.com
+DOMAIN-SUFFIX,one.one.one
+
 IP-CIDR,103.21.244.0/22,no-resolve
 IP-CIDR,103.22.200.0/22,no-resolve
 IP-CIDR,103.31.4.0/22,no-resolve

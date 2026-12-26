@@ -1,20 +1,13 @@
 # NAME: NaSDDNS
 
 DOMAIN,alidns.aliyuncs.com
-DOMAIN,api.nn.ci
 DOMAIN,checkip.amazonaws.com
 DOMAIN,checkip.dyndns.com
-DOMAIN,checkip.synology.com
-DOMAIN,checkipv6.synology.com
-DOMAIN,checkport.synology.com
-DOMAIN,ddns.synology.com
 DOMAIN,dnspod.tencentcloudapi.com
 DOMAIN,ifconfig.co
 DOMAIN,ifconfig.me
 DOMAIN,ip.sb
 DOMAIN,ipinfo.io
-DOMAIN,portcheck.transmissionbt.com
-DOMAIN,whatismyip.akamai.com
 DOMAIN-SUFFIX,1cooldns.com
 DOMAIN-SUFFIX,3322.com
 DOMAIN-SUFFIX,3322.net
@@ -145,3 +138,15 @@ DOMAIN-SUFFIX,webhop.me
 DOMAIN-SUFFIX,webredirect.org
 DOMAIN-SUFFIX,workisboring.com
 DOMAIN-SUFFIX,zapto.org
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,api.ipify.org
+DOMAIN-SUFFIX,api.nn.ci
+DOMAIN-SUFFIX,checkip.synology.com
+DOMAIN-SUFFIX,checkipv6.synology.com
+DOMAIN-SUFFIX,checkport.synology.com
+DOMAIN-SUFFIX,ddns.synology.com
+DOMAIN-SUFFIX,netdata.cloud
+DOMAIN-SUFFIX,portcheck.transmissionbt.com
+DOMAIN-SUFFIX,suo.yt
+DOMAIN-SUFFIX,whatismyip.akamai.com

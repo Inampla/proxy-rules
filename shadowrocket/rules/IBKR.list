@@ -5,13 +5,26 @@ DOMAIN-SUFFIX,ibkr.com
 DOMAIN-SUFFIX,ibkrguides.com
 DOMAIN-SUFFIX,interactiveadvisors.com
 DOMAIN-SUFFIX,forecastex.com
-# DOMAIN-SUFFIX,interactivebrokers.ca
-# DOMAIN-SUFFIX,interactivebrokers.co.uk
-# DOMAIN-SUFFIX,interactivebrokers.ie
-# DOMAIN-SUFFIX,interactivebrokers.com.au
-# DOMAIN-SUFFIX,interactivebrokers.com.hk
-# DOMAIN-SUFFIX,interactivebrokers.co.in
-# DOMAIN-SUFFIX,interactivebrokers.co.jp
-# DOMAIN-SUFFIX,interactivebrokers.com.sg
+DOMAIN-SUFFIX,interactivebrokers.ca
+DOMAIN-SUFFIX,interactivebrokers.co.uk
+DOMAIN-SUFFIX,interactivebrokers.ie
+DOMAIN-SUFFIX,interactivebrokers.com.au
+DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-SUFFIX,interactivebrokers.co.in
+DOMAIN-SUFFIX,interactivebrokers.co.jp
+DOMAIN-SUFFIX,interactivebrokers.com.sg
 
 DOMAIN-SUFFIX,ibllc.com
+
+# Account, service and API endpoints
+DOMAIN,api.ibkr.com
+DOMAIN,gdcdyn.interactivebrokers.com
+DOMAIN,ndcdyn.interactivebrokers.com
+DOMAIN,forecasttrader.interactivebrokers.com
+DOMAIN,www.interactivebrokers.com.hk
+
+# Additional service domains
+DOMAIN-SUFFIX,interactivebrokers.hk
+DOMAIN-SUFFIX,interactivebrokers.eu
+DOMAIN-SUFFIX,ibkrcampus.com
+DOMAIN-SUFFIX,ibkrinvestmentor.com

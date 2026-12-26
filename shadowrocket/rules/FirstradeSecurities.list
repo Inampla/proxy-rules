@@ -5,3 +5,8 @@ DOMAIN-SUFFIX,firstrade.info
 
 DOMAIN,d4l0yihtmj3iw.cloudfront.net
 DOMAIN-SUFFIX,firstrade.net
+
+# Account, service and API endpoints
+DOMAIN,data-api.firstrade.net
+DOMAIN,signup.firstrade.com
+DOMAIN,invest.firstrade.com

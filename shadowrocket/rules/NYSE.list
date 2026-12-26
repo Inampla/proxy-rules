@@ -1,3 +1,9 @@
 # NAME: NYSE
 
 DOMAIN-SUFFIX,nyse.com
+
+# Account, service and API endpoints
+DOMAIN,sso.nyse.com
+DOMAIN,sso.ice.com
+DOMAIN,static.nyse.com
+DOMAIN,www.nyse.com

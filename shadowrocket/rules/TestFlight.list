@@ -4,3 +4,6 @@ DOMAIN,beta.apple.com
 DOMAIN,testflight.apple.com.edgekey.net
 DOMAIN-SUFFIX,testflight.apple.com
 DOMAIN-SUFFIX,testflightapp.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-KEYWORD,testflight

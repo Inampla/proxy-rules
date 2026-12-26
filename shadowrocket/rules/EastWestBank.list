@@ -2,8 +2,14 @@
 
 DOMAIN-SUFFIX,eastwestbank.com
 DOMAIN-SUFFIX,velobank.com
-# DOMAIN-SUFFIX,eastwestbank.com.cn
-# DOMAIN-SUFFIX,eastwest.bankonline.com
+DOMAIN-SUFFIX,eastwestbank.com.cn
 
 DOMAIN,depositbridgeplus-eastwestbank.fisglobal.com
 DOMAIN,eastwestbank.banzai.org
+
+# Account, service and API endpoints
+DOMAIN,online.eastwestbank.com
+DOMAIN,business.eastwestbank.com
+DOMAIN,bridge.eastwestbank.com.cn
+DOMAIN,eastwest.bankonline.com
+DOMAIN,mpp.velobank.com

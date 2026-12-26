@@ -1,4 +1,18 @@
-# NAME: OCBC Hong Kong
+# NAME: OCBC
 
 DOMAIN,velocity.ocbc.com
 DOMAIN-SUFFIX,ocbc.com.hk
+
+# Account, service and API endpoints
+DOMAIN,internet.ocbc.com
+DOMAIN,ebanking.ocbc.com.hk
+DOMAIN,ebcn.ocbc.com.cn
+DOMAIN,cbcn.ocbc.com
+DOMAIN,internet.ocbc.com.my
+
+# Additional service domains
+DOMAIN-SUFFIX,ocbc.com
+DOMAIN-SUFFIX,ocbc.com.cn
+DOMAIN-SUFFIX,ocbc.com.mo
+DOMAIN-SUFFIX,ocbc.com.my
+DOMAIN-SUFFIX,ocbcnisp.com

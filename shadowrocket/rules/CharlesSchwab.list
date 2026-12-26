@@ -18,10 +18,16 @@ DOMAIN-SUFFIX,schwabplan.com
 DOMAIN-SUFFIX,thinkorswim.com
 DOMAIN-SUFFIX,tdameritrade.com
 DOMAIN-SUFFIX,tos.mx
-# DOMAIN-SUFFIX,schwab.co.uk
-# DOMAIN-SUFFIX,schwab.com.hk
-# DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
 
 DOMAIN-SUFFIX,csimfunds.com
 DOMAIN-SUFFIX,schwab529plan.com
 DOMAIN-SUFFIX,schwabinstitutional.com
+
+# Account, service and API endpoints
+DOMAIN,client.schwab.com
+DOMAIN,auth.schwab.com
+DOMAIN,developer.schwab.com
+DOMAIN,api.schwabapi.com

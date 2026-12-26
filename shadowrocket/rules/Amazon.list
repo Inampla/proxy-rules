@@ -140,3 +140,15 @@ DOMAIN-SUFFIX,wholeplanetfoundation.org
 DOMAIN-SUFFIX,yamaxun.cn
 DOMAIN-SUFFIX,yamaxun.com
 DOMAIN-SUFFIX,z.cn
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,amaaozn.com
+DOMAIN-SUFFIX,amazonlumberyard.wang
+DOMAIN-SUFFIX,amazontools.com
+DOMAIN-SUFFIX,amazontours.com
+DOMAIN-SUFFIX,kindle.co.jp
+DOMAIN-SUFFIX,xn--cckwcxetd
+DOMAIN-SUFFIX,xn--jlq480n2rg
+DOMAIN-SUFFIX,yamaxun
+DOMAIN-SUFFIX,zappos
+URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

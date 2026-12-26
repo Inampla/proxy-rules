@@ -4,3 +4,13 @@ DOMAIN-SUFFIX,endpoints.huggingface.cloud
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
+
+# Service endpoints
+DOMAIN,api.hf.space
+DOMAIN,cdn-lfs.huggingface.co
+DOMAIN,cdn-lfs.hf.co
+DOMAIN,cdn-lfs-us-1.hf.co
+DOMAIN,cdn-lfs-eu-1.hf.co
+DOMAIN,cas-bridge.xethub.hf.co
+DOMAIN,cas-server.xethub.hf.co
+DOMAIN,transfer.xethub.hf.co

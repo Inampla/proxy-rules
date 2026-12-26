@@ -1,6 +1,5 @@
 # NAME: Vercel
 
-DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,err.sh
 DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,nextjs.org
@@ -9,8 +8,6 @@ DOMAIN-SUFFIX,skills.sh
 DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,title.sh
 DOMAIN-SUFFIX,turborepo.org
-DOMAIN-SUFFIX,v0.app
-DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com

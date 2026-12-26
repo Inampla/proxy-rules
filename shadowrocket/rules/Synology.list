@@ -26,3 +26,8 @@ DOMAIN-SUFFIX,synologyssb.com
 DOMAIN-SUFFIX,synologyupdate.com
 DOMAIN-SUFFIX,synosh.cn
 DOMAIN-SUFFIX,synozh.cn
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,dsmunas.com
+DOMAIN-SUFFIX,dsmunas.net
+DOMAIN-SUFFIX,dsmunas.org

@@ -9,7 +9,13 @@ DOMAIN-SUFFIX,lanterncredit.com
 DOMAIN-SUFFIX,galileo-ft.com
 DOMAIN-SUFFIX,technisys.com
 DOMAIN-SUFFIX,gpsrv.com
-# DOMAIN-SUFFIX,sofi.hk
+DOMAIN-SUFFIX,sofi.hk
 
 DOMAIN,d32ijn7u0aqfv4.cloudfront.net
 DOMAIN-SUFFIX,soficdn.net
+
+# Account, service and API endpoints
+DOMAIN,login.sofi.com
+DOMAIN,api.sofi.com
+DOMAIN,cms.soficdn.net
+DOMAIN,www.sofi.hk

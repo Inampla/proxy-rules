@@ -19,3 +19,13 @@ DOMAIN-SUFFIX,webullapp.com
 DOMAIN-SUFFIX,webullcorp.com
 DOMAIN-SUFFIX,webullfinance.com
 DOMAIN-SUFFIX,webullfintech.com
+
+# Account, service and API endpoints
+DOMAIN,app.webull.com
+DOMAIN,passport.webull.com.sg
+DOMAIN,trade.webullfintech.com
+DOMAIN,quotes-gw.webullfintech.com
+DOMAIN,data.webullfintech.com
+DOMAIN,api.webull.com
+DOMAIN,wbstatic.webullfintech.com
+DOMAIN,developer.webull.com

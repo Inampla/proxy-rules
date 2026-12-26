@@ -1,3 +1,7 @@
 # NAME: Groq
 
 DOMAIN-SUFFIX,groq.com
+
+# Service endpoints
+DOMAIN,api.groq.com
+DOMAIN,console.groq.com

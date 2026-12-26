@@ -5,3 +5,7 @@ DOMAIN-SUFFIX,mask-canary.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.apple-dns.net
 DOMAIN-SUFFIX,mask.icloud.com
+
+# Restored from main (d2fb0c9).
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-t.apple-dns.net

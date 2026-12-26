@@ -1,6 +1,5 @@
 # NAME: HP
 
-DOMAIN,hpstore.corpmerchandise.com
 DOMAIN-SUFFIX,8008206616.com
 DOMAIN-SUFFIX,colorprotechnology.com
 DOMAIN-SUFFIX,compaq.org
@@ -143,3 +142,6 @@ DOMAIN-SUFFIX,workstations.tv
 DOMAIN-SUFFIX,www8-hp.com
 DOMAIN-SUFFIX,xn--6eup7j.com
 DOMAIN-SUFFIX,xn--6eup7j.net
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,hpstore.corpmerchandise.com

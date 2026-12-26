@@ -2,3 +2,10 @@
 
 DOMAIN-SUFFIX,sgx.com
 DOMAIN-SUFFIX,sgxgroup.com
+
+# Account, service and API endpoints
+DOMAIN,api.sgx.com
+DOMAIN,api2.sgx.com
+DOMAIN,api5.sgx.com
+DOMAIN,links.sgx.com
+DOMAIN,trademobile.sgx.com

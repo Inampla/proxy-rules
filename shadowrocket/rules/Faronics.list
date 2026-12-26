@@ -1,6 +1,5 @@
 # NAME: Faronics
 
-DOMAIN,faronics.kayako.com
 DOMAIN-SUFFIX,clickedu.co.uk
 DOMAIN-SUFFIX,deepfreeze.co.uk
 DOMAIN-SUFFIX,deepfreeze.com
@@ -18,3 +17,7 @@ DOMAIN-SUFFIX,faronics.eu
 DOMAIN-SUFFIX,faronics.tech
 DOMAIN-SUFFIX,faronicslabs.com
 DOMAIN-SUFFIX,faronicswise.co.uk
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,faronics.kayako.com
+DOMAIN-SUFFIX,faronicswise.com

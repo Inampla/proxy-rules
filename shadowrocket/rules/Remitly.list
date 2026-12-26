@@ -1,3 +1,8 @@
 # NAME: Remitly
 
 DOMAIN-SUFFIX,remitly.com
+
+# Account, service and API endpoints
+DOMAIN,api.remitly.com
+DOMAIN,developer.remitly.com
+DOMAIN,uel.remitly.io

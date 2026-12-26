@@ -16,3 +16,7 @@ DOMAIN-SUFFIX,music.apple.com
 DOMAIN-SUFFIX,musickit.net
 DOMAIN-WILDCARD,aod-*.itunes.apple.com
 DOMAIN-WILDCARD,audio-*.itunes.apple.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,blobstore.apple.com
+USER-AGENT,Music*

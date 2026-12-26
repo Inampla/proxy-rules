@@ -3,3 +3,10 @@
 DOMAIN-SUFFIX,revolut.com
 DOMAIN-SUFFIX,revolut.me
 DOMAIN-SUFFIX,revolut.codes
+
+# Account, service and API endpoints
+DOMAIN,app.revolut.com
+DOMAIN,sso.revolut.com
+DOMAIN,api.revolut.com
+DOMAIN,merchant.revolut.com
+DOMAIN,sandbox-merchant.revolut.com

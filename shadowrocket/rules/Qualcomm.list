@@ -1,7 +1,6 @@
 # NAME: Qualcomm
 
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
-DOMAIN,qualcomm.sc.omtrdc.net
 DOMAIN-SUFFIX,airgonetworks.com
 DOMAIN-SUFFIX,berkanawireless.com
 DOMAIN-SUFFIX,brewmp.com
@@ -49,3 +48,7 @@ DOMAIN-SUFFIX,wipower.com
 DOMAIN-SUFFIX,wirelessreach.com
 DOMAIN-SUFFIX,xtracloud.cn
 DOMAIN-SUFFIX,xtracloud.net
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,patenttruth.org
+DOMAIN-SUFFIX,qualcomm.sc.omtrdc.net

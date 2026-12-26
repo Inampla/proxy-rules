@@ -2,7 +2,6 @@
 
 DOMAIN,amp.akamaized.net
 DOMAIN,api.npms.io
-DOMAIN,api.statsig.com
 DOMAIN,binaries.prisma.sh
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,c.evidon.com
@@ -15,13 +14,11 @@ DOMAIN,cdn.skypack.dev
 DOMAIN,cdn.tailwindcss.com
 DOMAIN,cdn.workos.com
 DOMAIN,cert.int-x3.letsencrypt.org
-DOMAIN,client-api.arkoselabs.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN,developers.facebook.com
 DOMAIN,download.oracle.com
 DOMAIN,esm.sh
-DOMAIN,events.statsigapi.net
 DOMAIN,featureassets.org
 DOMAIN,firebase.googleapis.com
 DOMAIN,firebaseappcheck.googleapis.com
@@ -32,8 +29,6 @@ DOMAIN,firebasedynamiclinks-ipv6.googleapis.com
 DOMAIN,firebasedynamiclinks.googleapis.com
 DOMAIN,firebaseinappmessaging.googleapis.com
 DOMAIN,firebaseinstallations.googleapis.com
-DOMAIN,firebaselogging-pa.googleapis.com
-DOMAIN,firebaselogging.googleapis.com
 DOMAIN,firebaseperusertopics-pa.googleapis.com
 DOMAIN,firebaseremoteconfig.googleapis.com
 DOMAIN,forwarder.workos.com
@@ -464,3 +459,24 @@ DOMAIN-SUFFIX,yarnpkg.com
 DOMAIN-SUFFIX,yogalayout.com
 DOMAIN-SUFFIX,ziglang.org
 DOMAIN-SUFFIX,zsh.org
+
+# Restored from main (d2fb0c9) — shared infrastructure.
+DOMAIN-SUFFIX,algolia.net
+DOMAIN-SUFFIX,api.statsig.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,bam.nr-data.net
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,debian.com
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+DOMAIN-SUFFIX,firebaselogging.googleapis.com
+DOMAIN-SUFFIX,helpshift.com
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,observeit.net
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,spring.net
+
+# Shared app infrastructure. Specific app and privacy rules take priority.
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-SUFFIX,braze.com

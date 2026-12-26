@@ -9,3 +9,11 @@ DOMAIN-SUFFIX,squarecdn.com
 DOMAIN-SUFFIX,squarecloudservices.com
 DOMAIN-SUFFIX,squareup.com
 DOMAIN-SUFFIX,squareupsandbox.com
+
+# Account, service and API endpoints
+DOMAIN,app.squareup.com
+DOMAIN,api.squareup.com
+DOMAIN,connect.squareup.com
+DOMAIN,connect.squareupsandbox.com
+DOMAIN,developer.squareup.com
+DOMAIN,square-production.s3.amazonaws.com

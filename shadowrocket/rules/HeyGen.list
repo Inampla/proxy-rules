@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,heygen.ai
 DOMAIN-SUFFIX,heygen.com
+
+# Service endpoints
+DOMAIN,app.heygen.com
+DOMAIN,auth.heygen.com
+DOMAIN,platform.heygen.com
+DOMAIN,api.heygen.com

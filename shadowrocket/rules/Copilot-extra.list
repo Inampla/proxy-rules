@@ -1,5 +1,9 @@
 # NAME: Copilot Extra
-
+# Microsoft 365 and Copilot-specific Office endpoints
 DOMAIN,m365.cloud.microsoft
+DOMAIN,copilot.microsoft365.com
+DOMAIN,odc.officeapps.live.com
+DOMAIN,cdn.odc.officeapps.live.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,m365copilot.com
-DOMAIN,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot-stg.com

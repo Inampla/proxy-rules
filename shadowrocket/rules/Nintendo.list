@@ -126,3 +126,12 @@ DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
 DOMAIN-SUFFIX,yoshisnewisland.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,100classicbooks.com
+DOMAIN-SUFFIX,flipnotestudio.com
+DOMAIN-SUFFIX,pokedex3d.com
+DOMAIN-SUFFIX,pokemonwifi.net
+DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,wiifitu.com
+IP-CIDR,35.192.0.0/12,no-resolve

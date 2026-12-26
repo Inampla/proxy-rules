@@ -4,3 +4,9 @@ DOMAIN,www.adyen.help
 DOMAIN-SUFFIX,adyen.com
 DOMAIN-SUFFIX,adyen.link
 DOMAIN-SUFFIX,adyenpayments.com
+
+# Account, service and API endpoints
+DOMAIN,ca-live.adyen.com
+DOMAIN,checkoutshopper-live.adyen.com
+DOMAIN,checkout-test.adyen.com
+DOMAIN,status.adyen.com

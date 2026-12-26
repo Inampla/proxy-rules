@@ -1,7 +1,5 @@
 # NAME: Discord
 
-DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
-DOMAIN,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
 DOMAIN-SUFFIX,bigbeans.solutions
@@ -29,3 +27,8 @@ DOMAIN-SUFFIX,discordmerch.com
 DOMAIN-SUFFIX,discordsays.com
 DOMAIN-SUFFIX,discordstatus.com
 DOMAIN-SUFFIX,watchanimeattheoffice.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com
+DOMAIN-SUFFIX,discordpartygames.com
+DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com

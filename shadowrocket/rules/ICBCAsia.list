@@ -1,0 +1,7 @@
+# NAME: ICBC (Asia)
+# Only the two ICBC Asia banking hosts under icbc.com.cn are included.
+
+DOMAIN,myebankasia.icbc.com.cn
+DOMAIN,corpebankasia.icbc.com.cn
+
+DOMAIN-SUFFIX,icbcasia.com

@@ -5,3 +5,11 @@ DOMAIN-SUFFIX,fidelitydigitalassets.com
 DOMAIN-SUFFIX,fidelityinvestments.com
 DOMAIN-SUFFIX,fidelityworkplace.com
 DOMAIN-SUFFIX,netbenefits.com
+
+# Account, service and API endpoints
+DOMAIN,auth.fidelity.com
+DOMAIN,login.fidelity.com
+DOMAIN,accountopening.fidelity.com
+DOMAIN,digital.fidelity.com
+DOMAIN,digitalservices.fidelity.com
+DOMAIN,quotes.fidelity.com

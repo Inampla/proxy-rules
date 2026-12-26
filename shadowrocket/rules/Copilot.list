@@ -1,18 +1,13 @@
 # NAME: Copilot
 
-DOMAIN,bing-shopping.microsoft-falcon.io
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-reports.github.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilot.bing.com
-DOMAIN,copilot.microsoft365.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,default.exp-tas.com
-DOMAIN,edgeservices.bing.com
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,m365.cloud.microsoft
 DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
@@ -24,10 +19,23 @@ DOMAIN,production-copilot-host.webpubsub.azure.com
 DOMAIN,services.bingapis.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,copilot.ai
-DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,m365copilot.com
 DOMAIN-WILDCARD,copilot-proxy.*.ghe.com
 DOMAIN-WILDCARD,copilot-reports-*.b01.azurefd.net
+
+# Restored from main (d2fb0c9).
+DOMAIN,gateway.bingviz.microsoft.net
+DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,edgeservices.bing.com
+
+# GitHub Copilot plans, report downloads and voice model delivery
+DOMAIN,api.githubcopilot.com
+DOMAIN,api.individual.githubcopilot.com
+DOMAIN,api.business.githubcopilot.com
+DOMAIN,api.enterprise.githubcopilot.com
+DOMAIN,ai.azure.com
+DOMAIN,api.catalog.azureml.ms
+DOMAIN-WILDCARD,usagereports*.blob.core.windows.net
+DOMAIN-WILDCARD,amlwlrt4*.blob.core.windows.net

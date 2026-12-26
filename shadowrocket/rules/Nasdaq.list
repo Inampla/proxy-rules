@@ -7,3 +7,10 @@ DOMAIN-SUFFIX,nasdaqomx.com
 DOMAIN-SUFFIX,nasdaqomxnordic.com
 DOMAIN-SUFFIX,nasdaqtrader.com
 DOMAIN-SUFFIX,quandl.com
+
+# Account, service and API endpoints
+DOMAIN,listingcenter.nasdaq.com
+DOMAIN,api.nasdaq.com
+DOMAIN,data.nasdaq.com
+DOMAIN,indexes.nasdaqomx.com
+DOMAIN,search.nasdaq.net

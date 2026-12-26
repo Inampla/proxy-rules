@@ -1,0 +1,8 @@
+# NAME: Airstar Bank / EleBank
+
+DOMAIN,api.platform.elebank.com
+DOMAIN,cdn.wm.elebank.com
+DOMAIN,foss-hk.elebank.com
+
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,elebank.com

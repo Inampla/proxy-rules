@@ -1,9 +1,5 @@
 # NAME: EA
 
-DOMAIN,cloudsync-prod.s3.amazonaws.com
-DOMAIN,ea.tt.omtrdc.net
-DOMAIN,eaassets-a.akamaihd.net
-DOMAIN,origin-a.akamaihd.net
 DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,apexlegends.com
@@ -163,3 +159,13 @@ DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,visceralgames.com
 DOMAIN-SUFFIX,xdsummit.com
 DOMAIN-SUFFIX,yogify.com
+
+# Restored from main (d2fb0c9).
+DOMAIN,eaasserts-a.akamaihd.net
+DOMAIN,originasserts.akamaized.net
+DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
+DOMAIN-SUFFIX,ea.tt.omtrdc.net
+DOMAIN-SUFFIX,eaassets-a.akamaihd.net
+DOMAIN-SUFFIX,futunited.com
+DOMAIN-SUFFIX,heroesofdragonage.com
+DOMAIN-SUFFIX,origin-a.akamaihd.net

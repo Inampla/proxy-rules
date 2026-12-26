@@ -2,3 +2,6 @@
 
 DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,civitai.red
+
+# Service endpoints
+DOMAIN,developer.civitai.com

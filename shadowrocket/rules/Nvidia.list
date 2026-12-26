@@ -1,8 +1,6 @@
 # NAME: Nvidia
 
-DOMAIN,nvda.d2.sc.omtrdc.net
 DOMAIN,nvidia.custhelp.com
-DOMAIN,nvidia.tt.omtrdc.net
 DOMAIN,www.nventures.ai
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,geforce.co.kr
@@ -64,3 +62,10 @@ DOMAIN-SUFFIX,shotwithgeforce.com
 DOMAIN-SUFFIX,tegrazone.co.kr
 DOMAIN-SUFFIX,tegrazone.com
 DOMAIN-SUFFIX,tegrazone.kr
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,nvda.d2.sc.omtrdc.net
+DOMAIN-SUFFIX,nvidia.tt.omtrdc.net
+DOMAIN-SUFFIX,nvidiagrid.net
+DOMAIN-SUFFIX,tegrazone.co
+DOMAIN-SUFFIX,tegrazone.jp

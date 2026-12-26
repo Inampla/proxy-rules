@@ -3,3 +3,20 @@
 DOMAIN-SUFFIX,dbs.com
 DOMAIN-SUFFIX,dbs.com.hk
 DOMAIN-SUFFIX,dbs.com.sg
+
+# Account, service and API endpoints
+DOMAIN,internet-banking.dbs.com.sg
+DOMAIN,internet-banking.hk.dbs.com
+DOMAIN,internet-banking.dbs.com.cn
+DOMAIN,ideal.dbs.com
+DOMAIN,www.hk.dbs.com
+DOMAIN,stockquote.dbs.com
+DOMAIN,www1.dbsvonline.com
+
+# Additional service domains
+DOMAIN-SUFFIX,dbs.com.cn
+DOMAIN-SUFFIX,dbs.com.tw
+DOMAIN-SUFFIX,dbs.id
+DOMAIN-SUFFIX,dbs.bank.in
+DOMAIN-SUFFIX,dbsvickers.com
+DOMAIN-SUFFIX,dbsvonline.com

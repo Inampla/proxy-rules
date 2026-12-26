@@ -1,3 +1,9 @@
 # NAME: DeepL
 
 DOMAIN-SUFFIX,deepl.com
+
+# Service endpoints
+DOMAIN,api.deepl.com
+DOMAIN,api-free.deepl.com
+DOMAIN,static.deepl.com
+DOMAIN,marketplace.deepl-partners.com

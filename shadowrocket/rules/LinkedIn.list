@@ -14,3 +14,6 @@ DOMAIN-SUFFIX,linkedin.cn
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,linkedinlearning.com
 DOMAIN-SUFFIX,lnkd.in
+
+# Restored from main (d2fb0c9).
+DOMAIN,licdn.cn.cdn20.com

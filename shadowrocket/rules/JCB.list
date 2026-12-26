@@ -13,3 +13,9 @@ DOMAIN-SUFFIX,mm.jcb
 DOMAIN-SUFFIX,th.jcb
 DOMAIN-SUFFIX,tw.jcb
 DOMAIN-SUFFIX,vn.jcb
+
+# Account, service and API endpoints
+DOMAIN,my.jcb.co.jp
+
+# Additional service domains
+DOMAIN-SUFFIX,jcbcard.cn

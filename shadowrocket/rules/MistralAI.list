@@ -1,3 +1,8 @@
 # NAME: MistralAI
 
 DOMAIN-SUFFIX,mistral.ai
+
+# Service endpoints
+DOMAIN,console.mistral.ai
+DOMAIN,api.mistral.ai
+DOMAIN,chat.mistral.ai

@@ -1,3 +1,21 @@
 # NAME: Bank of East Asia
 
 DOMAIN-SUFFIX,hkbea.com
+
+# Account, service and API endpoints
+DOMAIN,online.hkbea.com
+DOMAIN,corponline.hkbea.com
+DOMAIN,docupload.hkbea.com
+DOMAIN,corpbank.hkbea.com.cn
+DOMAIN,ebank.hkbea.com.cn
+DOMAIN,mo.hkbea-cyberbanking.com
+DOMAIN,sg.hkbea-cyberbanking.com
+DOMAIN,uk.hkbea-cyberbanking.com
+
+# Additional service domains
+DOMAIN-SUFFIX,hkbea.co.uk
+DOMAIN-SUFFIX,hkbea.com.cn
+DOMAIN-SUFFIX,hkbea.com.mo
+DOMAIN-SUFFIX,hkbea.com.sg
+DOMAIN-SUFFIX,hkbea.com.tw
+DOMAIN-SUFFIX,hkbea-cyberbanking.com

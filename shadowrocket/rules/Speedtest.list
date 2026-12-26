@@ -27,9 +27,7 @@ DOMAIN,sp.msp-ict.com
 DOMAIN,speed-interior.shatel.ir
 DOMAIN,speed.btcom.kz
 DOMAIN,speed.cable-giant.com.tw
-DOMAIN,speed.cloudflare.com
 DOMAIN,speed.coe.ad.jp
-DOMAIN,speed.dler.io
 DOMAIN,speed.googlefiber.net
 DOMAIN,speed.hinet.net
 DOMAIN,speed.nccu.edu.tw
@@ -335,3 +333,8 @@ DOMAIN-SUFFIX,wifiman.me
 DOMAIN-SUFFIX,wifispeed.io
 DOMAIN-SUFFIX,xn--zcka2bjc9dzp.jp
 DOMAIN-SUFFIX,yournetspeed.com
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speed.dler.io
+USER-AGENT,SpeedTest*

@@ -3,3 +3,12 @@
 DOMAIN-SUFFIX,wellsfargo.com
 DOMAIN-SUFFIX,wellsfargomedia.com
 DOMAIN-SUFFIX,wf.com
+
+# Account, service and API endpoints
+DOMAIN,web.secure.wellsfargo.com
+DOMAIN,connect.secure.wellsfargo.com
+DOMAIN,online.wellsfargo.com
+DOMAIN,confirmcard.wellsfargo.com
+DOMAIN,oam.wellsfargo.com
+DOMAIN,api.wellsfargo.com
+DOMAIN,static.wellsfargo.com

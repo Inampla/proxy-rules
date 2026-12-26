@@ -2,3 +2,6 @@
 
 DOMAIN,api.together.xyz
 DOMAIN-SUFFIX,together.ai
+
+# Service endpoints
+DOMAIN,api.together.ai

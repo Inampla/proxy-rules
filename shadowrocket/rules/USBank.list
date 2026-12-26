@@ -2,3 +2,9 @@
 
 DOMAIN-SUFFIX,usbank.com
 DOMAIN-SUFFIX,usbankgomobile.com
+
+# Account, service and API endpoints
+DOMAIN,auth.usbank.com
+DOMAIN,onlinebanking.usbank.com
+DOMAIN,onboarding.usbank.com
+DOMAIN,mortgageapply.usbank.com

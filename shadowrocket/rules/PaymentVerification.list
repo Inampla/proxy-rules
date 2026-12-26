@@ -1,0 +1,10 @@
+# NAME: Payment verification
+# Shared financial endpoints. The hostname does not identify the issuing bank.
+
+# Plaid Hosted Link, Link SDK and production API
+DOMAIN,secure.plaid.com
+DOMAIN,cdn.plaid.com
+DOMAIN,production.plaid.com
+
+# CardinalCommerce 3-D Secure production data collection
+DOMAIN,centinelapi.cardinalcommerce.com

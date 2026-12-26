@@ -15,3 +15,7 @@ DOMAIN-SUFFIX,s81c.com
 DOMAIN-SUFFIX,skillsbuild.org
 DOMAIN-SUFFIX,softlayer.com
 DOMAIN-SUFFIX,softlayer.net
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,weather.com
+DOMAIN-SUFFIX,weatherchannel

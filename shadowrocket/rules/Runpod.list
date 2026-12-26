@@ -3,3 +3,9 @@
 DOMAIN,api.runpod.ai
 DOMAIN-SUFFIX,proxy.runpod.net
 DOMAIN-SUFFIX,runpod.io
+
+# Service endpoints
+DOMAIN,console.runpod.io
+DOMAIN,agents.runpod.io
+DOMAIN,media.getrunpod.io
+DOMAIN,api.runpod.io

@@ -1,3 +1,10 @@
 # NAME: Hang Seng Bank
 
 DOMAIN-SUFFIX,hangseng.com
+
+# Account, service and API endpoints
+DOMAIN,www.hangseng.com
+DOMAIN,www.warrants.hangseng.com
+
+# Additional service domains
+DOMAIN-SUFFIX,hangseng.com.cn

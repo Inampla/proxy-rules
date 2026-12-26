@@ -1,3 +1,12 @@
 # NAME: HSBC Hong Kong
 
 DOMAIN-SUFFIX,hsbc.com.hk
+
+# Account, service and API endpoints
+DOMAIN,www.hsbc.com.hk
+DOMAIN,retailbank.hsbc.com.hk
+DOMAIN,www.online-banking.business.hsbc.com.hk
+DOMAIN,investments3.personal-banking.hsbc.com.hk
+DOMAIN,investments4.personal-banking.hsbc.com.hk
+DOMAIN,myportfolio.personal-banking.hsbc.com.hk
+DOMAIN,payme.hsbc.com.hk

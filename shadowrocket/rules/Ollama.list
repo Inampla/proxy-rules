@@ -2,3 +2,6 @@
 
 DOMAIN,registry.ollama.ai
 DOMAIN-SUFFIX,ollama.com
+
+# Documentation assets
+DOMAIN,ollama-9269c548.mintlify.site

@@ -1,3 +1,5 @@
 # NAME: Claude Extra
-
-DOMAIN-SUFFIX,claude.com
+# Console, OAuth token exchange, enterprise account administration and SSO
+DOMAIN,platform.claude.com
+DOMAIN,admin.claude.com
+DOMAIN,sso.claude.com

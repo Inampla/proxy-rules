@@ -3,3 +3,10 @@
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,wise-sandbox.com
 DOMAIN-SUFFIX,wise.com
+
+# Account, service and API endpoints
+DOMAIN,api.wise.com
+DOMAIN,api.transferwise.com
+DOMAIN,docs.wise.com
+DOMAIN,status.wise.com
+DOMAIN,wise-app.sng.link

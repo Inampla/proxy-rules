@@ -1,9 +1,5 @@
 # NAME: Battle
 
-DOMAIN,blzddist1-a.akamaihd.net
-DOMAIN,blzddistkr1-a.akamaihd.net
-DOMAIN,bnet.163.com
-DOMAIN,bnetproduct-a.akamaihd.net
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlenet.com
 DOMAIN-SUFFIX,battlenet.com.cn
@@ -12,3 +8,11 @@ DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blizzard.net
 DOMAIN-SUFFIX,blz-contentstack.com
 DOMAIN-SUFFIX,blzstatic.cn
+
+# Restored from main (d2fb0c9).
+DOMAIN,blizzard.nefficient.co.kr
+DOMAIN,cdn.blz-contentstack.com
+DOMAIN-SUFFIX,blzddist1-a.akamaihd.net
+DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
+DOMAIN-SUFFIX,bnet.163.com
+DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net

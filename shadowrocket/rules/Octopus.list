@@ -1,3 +1,6 @@
 # NAME: Octopus Hong Kong
 
 DOMAIN-SUFFIX,octopus.com.hk
+
+# Account, service and API endpoints
+DOMAIN,app.octopus.com.hk

@@ -6,3 +6,7 @@ DOMAIN-SUFFIX,langchain-byoc.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,langgraph.app
 DOMAIN-SUFFIX,smithbox.dev
+
+# Service endpoints
+DOMAIN,smith.langchain.com
+DOMAIN,chat.langchain.com

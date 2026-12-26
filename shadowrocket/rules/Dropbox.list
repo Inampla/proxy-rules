@@ -1,8 +1,6 @@
 # NAME: Dropbox
 
 DOMAIN,dropbox-api.arkoselabs.com
-DOMAIN,dropbox.zendesk.com
-DOMAIN,paper-attachments.s3.amazonaws.com
 DOMAIN-SUFFIX,addtodropbox.com
 DOMAIN-SUFFIX,dash.ai
 DOMAIN-SUFFIX,db.tt
@@ -27,5 +25,9 @@ DOMAIN-SUFFIX,getdropbox.com
 DOMAIN-SUFFIX,hellofax.com
 DOMAIN-SUFFIX,hellosign.com
 DOMAIN-SUFFIX,reclaim.ai
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,dropbox.zendesk.com
+DOMAIN-SUFFIX,paper-attachments.s3.amazonaws.com
 
 IP-ASN,19679,no-resolve

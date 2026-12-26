@@ -1,6 +1,5 @@
 # NAME: GitLab
 
-DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,gitlab-static.net
 DOMAIN-SUFFIX,gitlab.cn
 DOMAIN-SUFFIX,gitlab.com
@@ -8,3 +7,7 @@ DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,gitlab.net
 DOMAIN-SUFFIX,gitlab.org
 DOMAIN-SUFFIX,gitter.im
+
+# Restored from main (d2fb0c9).
+DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitter-static.net

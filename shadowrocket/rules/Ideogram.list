@@ -1,3 +1,6 @@
 # NAME: Ideogram
 
 DOMAIN-SUFFIX,ideogram.ai
+
+# Service endpoints
+DOMAIN,api.ideogram.ai

@@ -3,3 +3,9 @@
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grammarly.io
 DOMAIN-SUFFIX,grammarly.net
+
+# Service endpoints
+DOMAIN,auth.grammarly.com
+DOMAIN,gateway.grammarly.com
+DOMAIN,goldengate.grammarly.com
+DOMAIN,app.grammarly.com
