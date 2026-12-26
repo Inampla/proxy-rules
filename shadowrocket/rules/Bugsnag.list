@@ -1,0 +1,8 @@
+# NAME: Bugsnag
+# Bugsnag · 程序异常监控
+
+DOMAIN,notify.bugsnag.com
+DOMAIN,sessions.bugsnag.com
+DOMAIN,notify.bugsnag.smartbear.com
+DOMAIN,sessions.bugsnag.smartbear.com
+DOMAIN-SUFFIX,bugsnag.com

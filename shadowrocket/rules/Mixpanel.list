@@ -1,0 +1,8 @@
+# NAME: Mixpanel
+# Mixpanel · 用户行为统计
+
+DOMAIN,api.mixpanel.com
+DOMAIN,api-eu.mixpanel.com
+DOMAIN,api-in.mixpanel.com
+DOMAIN,data.mixpanel.com
+DOMAIN,data-eu.mixpanel.com

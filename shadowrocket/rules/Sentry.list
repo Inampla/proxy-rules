@@ -1,0 +1,10 @@
+# NAME: Sentry
+# Sentry · 崩溃与异常收集
+
+DOMAIN-SUFFIX,ingest.sentry.io
+DOMAIN-SUFFIX,ingest.us.sentry.io
+DOMAIN-SUFFIX,ingest.de.sentry.io
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io

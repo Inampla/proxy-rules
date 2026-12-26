@@ -1,0 +1,24 @@
+# NAME: Datadog
+# Datadog · 性能监控、错误报告与日志上报
+
+DOMAIN,browser-intake-us1-fed-datadoghq.com
+DOMAIN,browser-intake-us3-datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN,browser-intake-datadoghq.eu
+DOMAIN,browser-intake-ap1-datadoghq.com
+DOMAIN,browser-intake-ap2-datadoghq.com
+DOMAIN,rum.browser-intake-datadoghq.com
+DOMAIN,http-intake.logs.datadoghq.com
+DOMAIN,http-intake.logs.us3.datadoghq.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,http-intake.logs.datadoghq.eu
+DOMAIN,http-intake.logs.ap1.datadoghq.com
+DOMAIN,http-intake.logs.ap2.datadoghq.com
+DOMAIN,browser-http-intake.logs.datadoghq.com
+DOMAIN,browser-http-intake.logs.datadoghq.eu
+DOMAIN,rum-http-intake.logs.datadoghq.com
+DOMAIN,rum-http-intake.logs.datadoghq.eu
+DOMAIN,gold.intake.datadoghq.com
+DOMAIN,gold.intake.ap1.datadoghq.com
+DOMAIN,gold.intake.ap2.datadoghq.com
+DOMAIN,trace.agent.datadoghq.com

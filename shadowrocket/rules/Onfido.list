@@ -1,0 +1,11 @@
+# NAME: Onfido
+# Onfido · 身份证件与生物识别
+
+DOMAIN-SUFFIX,onfido.app
+DOMAIN,id.onfido.com
+DOMAIN,sdk.onfido.com
+DOMAIN,assets.onfido.com
+DOMAIN,api.onfido.com
+DOMAIN,api.eu.onfido.com
+DOMAIN,api.us.onfido.com
+DOMAIN,api.ca.onfido.com

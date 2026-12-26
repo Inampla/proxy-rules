@@ -1,0 +1,8 @@
+# NAME: Socure
+# Socure · 数字身份与欺诈识别
+
+DOMAIN,verify.socure.com
+DOMAIN,verify-v2.socure.com
+DOMAIN,service.socure.com
+DOMAIN,sdk.socure.com
+DOMAIN,riskos.socure.com

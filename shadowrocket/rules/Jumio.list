@@ -1,0 +1,16 @@
+# NAME: Jumio
+# Jumio · 金融 KYC 身份核验
+
+DOMAIN-SUFFIX,web.amer-1.jumio.ai
+DOMAIN-SUFFIX,web.emea-1.jumio.ai
+DOMAIN-SUFFIX,web.apac-1.jumio.ai
+DOMAIN,web-sdk.amer-1.jumio.ai
+DOMAIN,web-sdk.emea-1.jumio.ai
+DOMAIN,web-sdk.apac-1.jumio.ai
+DOMAIN,api.amer-1.jumio.ai
+DOMAIN,api.emea-1.jumio.ai
+DOMAIN,api.apac-1.jumio.ai
+DOMAIN,auth.amer-1.jumio.ai
+DOMAIN,auth.emea-1.jumio.ai
+DOMAIN,auth.apac-1.jumio.ai
+DOMAIN,2fweb-sdk.emea-1.jumio.ai

@@ -1,0 +1,7 @@
+# NAME: Trulioo
+# Trulioo · 全球身份验证
+
+DOMAIN,api.trulioo.com
+DOMAIN,auth-api.trulioo.com
+DOMAIN,gateway.trulioo.com
+DOMAIN,mtls.primary.prod.trulioo.com

@@ -3,7 +3,6 @@
 DOMAIN,amp.akamaized.net
 DOMAIN,api.npms.io
 DOMAIN,binaries.prisma.sh
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,c.evidon.com
 DOMAIN,cdn.arkoselabs.com
 DOMAIN,cdn.auth0.com
@@ -14,7 +13,6 @@ DOMAIN,cdn.skypack.dev
 DOMAIN,cdn.tailwindcss.com
 DOMAIN,cdn.workos.com
 DOMAIN,cert.int-x3.letsencrypt.org
-DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN,developers.facebook.com
 DOMAIN,download.oracle.com
@@ -34,7 +32,6 @@ DOMAIN,firebaseremoteconfig.googleapis.com
 DOMAIN,forwarder.workos.com
 DOMAIN,frontend-apps-multi-region.workos.com
 DOMAIN,gems.rubyforge.org
-DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,images.workoscdn.com
 DOMAIN,l.evidon.com
 DOMAIN,maven-central.storage-download.googleapis.com
@@ -42,7 +39,6 @@ DOMAIN,maven.google.com
 DOMAIN,maven.oracle.com
 DOMAIN,mintlify.b-cdn.net
 DOMAIN,nix-community.github.io
-DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,sdk.iad-01.braze.com
 DOMAIN,setup.workos.com
 DOMAIN,workos.imgix.net
@@ -80,7 +76,6 @@ DOMAIN-SUFFIX,braveux.com
 DOMAIN-SUFFIX,brew.sh
 DOMAIN-SUFFIX,buck.build
 DOMAIN-SUFFIX,buckbuild.com
-DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,builtwithnix.org
 DOMAIN-SUFFIX,busybox.net
 DOMAIN-SUFFIX,cachix.org
@@ -97,7 +92,6 @@ DOMAIN-SUFFIX,codebuff.com
 DOMAIN-SUFFIX,compass.is
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,cpan.org
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,crocoblock.com
 DOMAIN-SUFFIX,ct.sendgrid.net
@@ -182,7 +176,6 @@ DOMAIN-SUFFIX,getcomposer.org
 DOMAIN-SUFFIX,getfedora.org
 DOMAIN-SUFFIX,getpaint.net
 DOMAIN-SUFFIX,getsafety.com
-DOMAIN-SUFFIX,getsentry.com
 DOMAIN-SUFFIX,getzola.org
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,git-scm.com
@@ -377,8 +370,6 @@ DOMAIN-SUFFIX,scala-sbt.org
 DOMAIN-SUFFIX,schemastore.org
 DOMAIN-SUFFIX,scientificlinux.org
 DOMAIN-SUFFIX,scoop.sh
-DOMAIN-SUFFIX,sentry-cdn.com
-DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,snap-telemetry.io
@@ -462,19 +453,15 @@ DOMAIN-SUFFIX,zsh.org
 
 # Restored from main (d2fb0c9) — shared infrastructure.
 DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,bam.nr-data.net
 DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,debian.com
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
 DOMAIN-SUFFIX,firebaselogging.googleapis.com
 DOMAIN-SUFFIX,helpshift.com
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,spring.net
 
 # Shared app infrastructure. Specific app and privacy rules take priority.
